@@ -19,7 +19,7 @@ Create a new user.
 
     {
       "user": {
-        "email": "gpburdell@camsys.com",
-        "password": "welcome1"
+        "email": "testuser@camsys.com",
+        "password": "testpassword"
       }
     }
