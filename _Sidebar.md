@@ -1,5 +1,5 @@
-## Contents
+### Contents
 
-### **[[Home]]**
+#### **[[Home]]**
 
-### **[[API Documentation]]**
+#### **[[API Documentation]]**
