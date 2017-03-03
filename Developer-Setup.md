@@ -4,6 +4,7 @@
 
 2. Create County and Zipcode tables:
 
-```shp2pgsql -a county.shp counties | psql -d <databasename> -U <username>```
-
-```shp2pgsql -a zipcode.shp zipcodes | psql -d <databasename> -U <username>```
+```
+shp2pgsql -a county.shp counties | psql -d <databasename> -U <username>
+shp2pgsql -a zipcode.shp zipcodes | psql -d <databasename> -U <username>
+```
