@@ -11,7 +11,7 @@ rake db:sample:all
 
 # Heroku Notes
 
-You'll need to set up a paid (Standard 0 or higher) Heroku server in order to run PostGIS.
+You'll need to set up a paid (Standard 0 or higher) Heroku server in order to run PostGIS. https://devcenter.heroku.com/articles/upgrading-heroku-postgres-databases#upgrade-with-pg-copy-default
 
 To get PostGIS running on heroku, manually change the DATABASE_URL to start with 'postgis' rather than 'postgres', as per: https://groups.google.com/forum/#!msg/rgeo-users/SDRhEeMZLWc/nue2sFRV6qwJ
 
