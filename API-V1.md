@@ -320,11 +320,12 @@ Supported Attributes
         "email": "gpburdell@gmail.com", 
         "first_name": "average", 
         "last_name": "Big D",
-        "lang": "en"
+        "lang": "en",
+        "preferred_trip_types": ["mode_transit", "mode_paratransit"]
       },
       "characteristics": {
         "over_65": false,
-  	"disability": true
+        "disability": true
       },
       "accommodations": {
         "wheelchair": false
