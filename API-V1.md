@@ -26,6 +26,10 @@ Relevant section of the API document is here: [https://developers.google.com/pla
 
 ## Places
 
+## Trips
+
+## Users
+
 ### 1. Sign In
 
 #### Description
@@ -101,10 +105,6 @@ True
 **Failure**
 
 False
-
-## Trips
-
-## Users
 
 ## Translations
 
