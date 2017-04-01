@@ -219,6 +219,139 @@ True
 
 False
 
+### 3. Get Traveler Profile
+
+#### Description
+
+Get Traveler profile of the currently logged in user. 
+
+#### URL
+
+    GET api/v1/users/profile
+
+#### Request
+
+**Example**
+
+    GET http://oneclick-pa-qa.herokuapp.com/api/v1/users/profile
+
+#### Results
+
+* email _string_
+* first_name _string_
+* last_name _string_
+* lang _string_ preferred language of the traveler
+* characteristics _array_ Hash array of answered characteristics questions
+* accommodations _array_ Hash array of answered accommodations questions
+* preferred_modes _array_ Array of modes that the traveler prefers to use.  This can be used to hide certain modes by default.
+
+**Example**
+
+    {
+      "email":"GeorgePBurdell@example.com",
+      "first_name":"George", 
+      "last_name":"Burdell", 
+      "lang": "en",
+      "characteristics": [
+        {
+          "name": "Disabled",
+          "code": "disabled",
+          "note": "Do you have a permanent or temporary disability?"
+        },
+        {
+          "name": "Veteran",
+          "code": "veteran",
+          "note": "Are you a military veteran?"
+        }
+      ],
+      "accommodations": [
+        {
+          "name": "Folding wheelchair accessible.",
+          "code": "folding_wheelchair_accessible",
+          "note": "Do you need a vehicle that has space for a folding wheelchair?"
+        },
+        {
+          "name": "Motorized wheelchair accessible.",
+          "code": "motorized_wheelchair_accessible",
+          "note": "Do you need a vehicle than has space for a motorized wheelchair?"
+        },
+        {
+          "name": "Curb-to-curb",
+          "code": "curb_to_curb",
+          "note": "Do you need delivery to the curb in front of your home?"
+        }
+      ],
+      "preferred_modes": [
+        "mode_paratransit",
+        "mode_transit"
+      ]
+    }
+
+### 4. Update Traveler Profile
+
+#### Description
+
+Update Traveler profile of the currently logged in user. It's currently customized for FindMyRidePA.  Should be generalized.
+
+#### URL
+
+    POST api/v1/users/update
+
+#### Request
+
+**Include the following Parameters in the request**	
+
+* attributes _json_ Contain attributes to be updated.
+* characteristics _json_ Contains updated characteristics questions.
+* accommodations _json_ Contains updated accommodations question.
+* password _string_ Updated Password
+* password_confirmation _string_ Confirm your password
+* lang _string_ Preferred language
+* preferred_modes _array_ Array of preferred modes
+
+Supported Attributes
+* first_name _string_
+* last_name _string_
+* email _string_ 
+* lang _string_ (e.g., 'en', 'es')
+* walking_speed _string_ [slow = 2mph, average = 3mph, fast = 4mph]
+* walking_distance _float_ Maximum miles a person is willing to walk.
+
+**Example**
+
+    {
+      "attributes": 
+      {
+        email: "dedwards@camsys.com", 
+        walking_speed: "average", 
+        walking_distance: "2.5"
+      },
+      "characteristics":
+      {
+        veteran: true,
+        ada_eligible: false
+      },
+      "accommodations":
+      {
+        stretcher: false,
+        folding_wheelchair: true
+      },
+      "booking":
+      [ 
+        { "service_id": 3, "user_name": "bob@bob.bob", "password": "B0B" }
+      ],
+      "lang":"es",
+      "preferred_modes", ["mode_paratransit", "mode_transit"]
+    }
+
+
+#### Results
+
+* will return status code 200 if user info was updated successfully, 400 if not
+* message _string_
+* booking["result"] _boolean_ If booking profile info was passed, did it all authenticate successfully?
+* booking["message"] _string_ Message describing the outcome of booking info authentication.
+
 ## IV Translations
 
 
