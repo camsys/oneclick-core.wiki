@@ -24,7 +24,7 @@ Relevant section of the API document is here: [https://developers.google.com/pla
 
 # API Calls
 
-## 1. Places
+## I Places
 
 ### 1. Points of Interest Search
 
@@ -63,7 +63,7 @@ Note 2: %25 is the URL code for the % sign.
 * page _int_
 * recordcount _int_ (count of all records matching criteria)
 
-## 1. Trips
+## II Trips
 
 ### 1. Select Itinerary
 
@@ -141,7 +141,7 @@ Cancel 1 or more booked/selected itineraries
 * itinerary_id _int_
 * success _boolean_
 
-## Users
+## III Users
 
 ### 1. Sign In
 
@@ -219,7 +219,7 @@ True
 
 False
 
-## Translations
+## IV Translations
 
 
 
