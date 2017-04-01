@@ -310,6 +310,8 @@ Supported Attributes
 * last_name _string_
 * email _string_ 
 * lang _string_ (e.g., 'en', 'es')
+* preferred_trip_types _array_ Array of trip types (e.g., 'mode_taxi', 'mode_transit', etc.)
+* preferred_modes _array_ (DEPRECATED) Alias for preferred_trip_types
 
 **Example**
 
