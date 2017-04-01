@@ -26,6 +26,43 @@ Relevant section of the API document is here: [https://developers.google.com/pla
 
 ## Places
 
+### 1. Points of Interest Search
+
+#### Description
+
+Returns a list of named locations whose names match the supplied search term.  The semantics of the search (i.e. starts with, contains, wildcard, etc) are abstracted from the client.  Default max results limit is something sensible (10?).  If an authentication token is present in the request and includeUserPois = true, then search user’s POIs as well as global POIs, default is global only. 
+
+#### URL
+
+    GET /api/v1/places/search
+
+#### Request
+
+**Include the following Parameters in the url**	
+
+* search_string _string_
+* maxresults _int_
+* includeUserPois _boolean_
+* pageSize _int_
+* resultsPerPage _int_
+
+Note 1: Use a % sign for wildcards.  Otherwise an exact match will be required.  
+
+Note 2: %25 is the URL code for the % sign.
+
+**Example**
+
+    http://oneclick-pa.herokuapp.com/api/v1/places/search?search_string=%25college%25
+
+#### Results
+
+**Success**
+
+* an _array_ of locations, with the name attribute containing the POI name, and scope indicating global or user-defined.
+* resultsPerPage _int_
+* page _int_
+* recordcount _int_ (count of all records matching criteria)
+
 ## Trips
 
 ## Users
