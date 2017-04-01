@@ -104,6 +104,43 @@ Save itineraries to My Trips
 
 Error Message
 
+## 2. Cancel/Unselect Itineraries
+
+### Description
+
+Cancel 1 or more booked/selected itineraries
+
+### URL
+
+    POST /api/v1/itineraries/cancel
+
+### Request
+
+**Include the following Parameters in the url**	
+
+* bookingcancellation_request _array_ of itinerary ids or booking_confirmations
+* itinerary_id _int_ Points to the id of a trip booked through 1-Click
+
+**Example**
+
+    {
+      "bookingcancellation_request": [
+        {
+          "itinerary_id": "3"
+        },
+        {
+          "itinerary_id": "4"
+        } 
+      ]
+    }
+
+### Results
+
+* cancellation_results _array_ Array of results for each requested cancellation
+* trip_id _int_
+* itinerary_id _int_
+* success _boolean_
+
 ## Users
 
 ### 1. Sign In
