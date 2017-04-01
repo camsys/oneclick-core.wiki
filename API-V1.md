@@ -242,7 +242,7 @@ Get Traveler profile of the currently logged in user.
 * last_name _string_
 * lang _string_ preferred language of the traveler
 * characteristics _array_ Hash array of answered characteristics questions
-* accommodations _array_ Hash array of answered accommodations questions
+* accommodations _array_ Hash array of accommodations questions that were answered as "Yes"
 * preferred_modes _array_ Array of modes that the traveler prefers to use.  This can be used to hide certain modes by default.
 
 **Example**
@@ -256,12 +256,14 @@ Get Traveler profile of the currently logged in user.
         {
           "name": "Disabled",
           "code": "disabled",
-          "note": "Do you have a permanent or temporary disability?"
+          "note": "Do you have a permanent or temporary disability?",
+          "value": true
         },
         {
           "name": "Veteran",
           "code": "veteran",
-          "note": "Are you a military veteran?"
+          "note": "Are you a military veteran?",
+          "value": false
         }
       ],
       "accommodations": [
