@@ -301,47 +301,32 @@ Update Traveler profile of the currently logged in user. It's currently customiz
 
 **Include the following Parameters in the request**	
 
-* attributes _json_ Contain attributes to be updated.
-* characteristics _json_ Contains updated characteristics questions.
-* accommodations _json_ Contains updated accommodations question.
-* password _string_ Updated Password
-* password_confirmation _string_ Confirm your password
-* lang _string_ Preferred language
-* preferred_modes _array_ Array of preferred modes
+* attributes _json_ Contain a JSON hash of supported attributes (see below) to be updated.
+* characteristics _json_ Contains hash of characteristic codes and values (true/false)
+* accommodations _json_ Contains hash of accommodations codes and values (true/false)
 
 Supported Attributes
 * first_name _string_
 * last_name _string_
 * email _string_ 
 * lang _string_ (e.g., 'en', 'es')
-* walking_speed _string_ [slow = 2mph, average = 3mph, fast = 4mph]
-* walking_distance _float_ Maximum miles a person is willing to walk.
 
 **Example**
 
     {
-      "attributes": 
-      {
-        email: "dedwards@camsys.com", 
-        walking_speed: "average", 
-        walking_distance: "2.5"
+      "attributes": {
+        "email": "gpburdell@gmail.com", 
+        "first_name": "average", 
+        "last_name": "Big D",
+        "lang": "en"
       },
-      "characteristics":
-      {
-        veteran: true,
-        ada_eligible: false
+      "characteristics": {
+  	"over_65": false,
+  	"disability": true
       },
-      "accommodations":
-      {
-        stretcher: false,
-        folding_wheelchair: true
-      },
-      "booking":
-      [ 
-        { "service_id": 3, "user_name": "bob@bob.bob", "password": "B0B" }
-      ],
-      "lang":"es",
-      "preferred_modes", ["mode_paratransit", "mode_transit"]
+      "accommodations": {
+        "wheelchair": false
+      }
     }
 
 
