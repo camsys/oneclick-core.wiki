@@ -65,6 +65,45 @@ Note 2: %25 is the URL code for the % sign.
 
 ## Trips
 
+### 1. Select Itinerary
+
+#### Description
+
+Save itineraries to My Trips
+
+#### URL
+
+    POST /api/v1/itineraries/select
+
+#### Request
+
+**Include the following Parameters in the request**	
+
+* select_itineraries _array_ Array of itineraries to be selected
+
+**Example**
+
+    {
+      "select_itineraries": [
+        {
+          itinerary_id:"1"
+        },
+        {
+          itinerary_id:"4"
+        }
+      ]
+    }
+
+#### Results
+
+**Success**
+
+200
+
+**Failure**
+
+Error Message
+
 ## Users
 
 ### 1. Sign In
