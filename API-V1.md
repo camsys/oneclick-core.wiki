@@ -213,11 +213,11 @@ Logout a user.  (Invalidate the authentication token.)
 
 **Success**
 
-True
+A success message
 
 **Failure**
 
-False
+An error message
 
 ### 3. Get Traveler Profile
 
