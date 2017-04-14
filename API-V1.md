@@ -1,4 +1,4 @@
-[[Places|API-V1#I-Places]]
+[[Places|API-V1#i-places]]
 
 # General API Notes
 
