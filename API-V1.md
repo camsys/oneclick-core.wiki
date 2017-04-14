@@ -1,3 +1,5 @@
+[[Places|API-V1#I-Places]]
+
 # General API Notes
 
 ## Format of URL
