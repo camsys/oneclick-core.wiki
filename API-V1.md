@@ -143,6 +143,12 @@ Cancel 1 or more booked/selected itineraries
 
 ## III Users
 
+### 0. Sign Up
+
+#### Description
+
+Creates a new user in the system.
+
 ### 1. Sign In
 
 #### Description
