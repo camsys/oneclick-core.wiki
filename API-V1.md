@@ -149,13 +149,69 @@ Cancel 1 or more booked/selected itineraries
 
 ## III Users
 
-### 0. Sign Up
+### 1. Sign Up
 
 #### Description
 
 Creates a new user in the system.
 
-### 1. Sign In
+#### URL
+
+POST /api/v1/sign_up 
+
+### Request
+
+**Include the following Parameters**	
+
+* email 
+* password
+* password_confirmation
+* first_name (optional)
+* last_name (optional)
+
+**Example**
+
+{ 
+	"email": "test_user_01@camsys.com", 
+	"password": "testpw", 
+	"password_confirmation": "testpw", 
+	"first_name": "Testy", 
+	"last_name": "McTesterton" 
+}
+
+#### Results
+
+**Success**
+
+* message _string_
+* email address _string_
+* authentication_token _string_  
+
+Email address and an authentication token.  The Authentication token must be passed in all future API requests.
+
+ {
+  "message": "User test_user_01@camsys.com successfully registered.",
+  "email": "test_user_01@camsys.com",
+  "authentication_token": "CCKPq3N9u9Sks2mDpQwi"
+}
+
+**Failure**
+
+An error message.
+
+{
+  "message": "User test_user_02@camsys.com could not be created.",
+  "errors": {
+    "email": [
+      "has already been taken"
+    ],
+    "password_confirmation": [
+      "doesn't match Password"
+    ]
+  }
+}
+
+### 2. Sign In
 
 #### Description
 
@@ -201,7 +257,7 @@ Email address and an authentication token.  The Authentication token must be pas
 
 An error message.
 
-### 2. Sign Out
+### 3. Sign Out
 
 #### Description 
 
@@ -231,7 +287,7 @@ A success message
 
 An error message
 
-### 3. Get Traveler Profile
+### 4. Get Traveler Profile
 
 #### Description
 
