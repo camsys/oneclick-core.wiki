@@ -1,4 +1,8 @@
+# API Documentation Table of Contents
 [[Places|API-V1#i-places]]
+[[Trips|API-V1#ii-trips]]
+[[Users|API-V1#iii-users]]
+[[Translations|API-V1#iv-translations]]
 
 # General API Notes
 
