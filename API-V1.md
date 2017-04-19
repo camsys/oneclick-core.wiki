@@ -147,6 +147,60 @@ Cancel 1 or more booked/selected itineraries
 * itinerary_id _int_
 * success _boolean_
 
+## 3. Get Past Trips
+
+### Description
+
+Get past trips for a traveler. Passing a max_results=N will limit the results to the N most recent trips planned within the date range. By default, N=10. Trips are return in descending order by date.
+
+### URL
+
+    GET api/v1/trips/past_trips
+
+### Request
+
+Include authentication headers with request. Include the following query parameters in the request:
+* max_results _int_ (optional) the maximum number of trips to return.  The default is 10
+
+### Results
+
+A trips array will be returned. Each trip will contain a hash of 1 itinerary. (return trip itinerary deprecated)
+
+{ "trips": [ { "0": { ITINERARY HASH } } ] }
+
+Each itinerary hash will contain the following information
+
+**ABOUT THE TRIP**
+* trip_id _integer_
+* origin _Google Place_
+* destination _Google Place_
+
+**ABOUT THE ASSOCIATED SERVICE**
+* logo_url _string_
+* phone _string_
+* service_comments _hash_
+* service_name _string_
+* url _string_
+
+**ABOUT THE ITINERARY ITSELF**
+* arrival _iso8601 time_
+* booking_confirmation (NOT YET SUPPORTED)
+* comment _null_ (DEPRECATED)
+* cost _float_ (same as fare)
+* departure _iso8601 time_
+* duration _float_ (total trip time in seconds)
+* fare _float_ (same as cost)
+* id _integer_
+* json_legs _hash_ (hash of all leg details (walking directions, transit directions, shapes, etc.) from OpenTripPlanner)
+* mode _string_
+* product_id _integer_ (NOT YET SUPPORTED)
+* status _string_ "active" (DEPRECATED)
+* transfers _null_ (DEPRECATED)
+* transit_time _float_ (total vehicle time in seconds)
+* wait_time _null_ (NOT YET SUPPORTED)
+* walk_distance _null_ (DEPRECATED)
+* walk_time _float_ (total walk time in seconds)
+
 ## III Users
 
 ### 1. Sign Up
