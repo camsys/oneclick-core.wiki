@@ -151,7 +151,7 @@ Cancel 1 or more booked/selected itineraries
 
 ### Description
 
-Get past trips for a traveler. Passing a max_results=N will limit the results to the N most recent trips planned within the date range. By default, N=10. Trips are return in descending order by date.
+Get past trips for a traveler. Passing a max_results=N will limit the results to the N most recent trips planned. By default, N=10. Trips are return in descending order by date.
 
 ### URL
 
@@ -200,6 +200,26 @@ Each itinerary hash will contain the following information
 * wait_time _null_ (NOT YET SUPPORTED)
 * walk_distance _null_ (DEPRECATED)
 * walk_time _float_ (total walk time in seconds)
+
+## 4. Get Future Trips
+
+### Description
+
+Get all the upcoming trips for a traveler. Passing a max_results=N will limit the results to the next N trips scheduled. By default, N=10. Trips are return in ascending order by date.
+
+### URL
+
+    GET api/v1/trips/future_trips
+
+### Request
+
+Include authentication headers with request. Include the following query parameters in the request:
+* max_results _int_ (optional) the maximum number of trips to return.  The default is 10
+
+### Results
+
+See past trips results, above.
+
 
 ## III Users
 
