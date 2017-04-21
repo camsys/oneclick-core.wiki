@@ -124,8 +124,8 @@ Plan a trip, receiving back an array of possible itineraries and other associate
 #### Legacy Plan Request
 
 **General Attributes**
-trip_purpose _string_
-itinerary_requests _array of trip requests_
+* trip_purpose _string_ [OPTIONAL]
+* itinerary_requests _array of trip requests_ [REQUIRED] (see below for details)
 
 **Trip Request Attributes**
 * start_location _Google Place_ [REQUIRED]
