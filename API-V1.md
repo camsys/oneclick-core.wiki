@@ -105,21 +105,21 @@ Location Hash Attributes:
 
 **Example**
 
-  {
-    "trip": {
-      "origin_attributes":{
-        "lat":42.369075,
-        "lng":-71.112259
+    {
+      "trip": {
+        "origin_attributes":{
+          "lat":42.369075,
+          "lng":-71.112259
+        },
+        "destination_attributes":{
+          "lat":42.358058,
+          "lng":-71.057109
+        },
+      "arrive_by": true,
+      "trip_time": "2017-04-21T14:12:00.843-04:00"
       },
-      "destination_attributes":{
-        "lat":42.358058,
-        "lng":-71.057109
-      },
-    "arrive_by": true,
-    "trip_time": "2017-04-21T14:12:00.843-04:00"
-    },
-    "modes": ["paratransit", "transit", "walk"]
-  }
+      "modes": ["paratransit", "transit", "walk"]
+    }
 
 #### Legacy Plan Request
 
