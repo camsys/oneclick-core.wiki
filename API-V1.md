@@ -84,16 +84,16 @@ Plan a trip, receiving back an array of possible itineraries and other associate
 
 #### Simplified Plan Request
 
-Trip Attributes (must be wrapped in a "trip" hash)
+**Trip Attributes** (must be wrapped in a "trip" hash)
 * origin_attributes _location_hash_ [REQUIRED] see below for details
 * destination_attributes _location_hash_ [REQUIRED] see below for details
 * arrive_by _boolean_ [OPTIONAL] defaults to false
 * trip_time _iso8601 time_ [OPTIONAL] defaults to current date/time
 
-In addition, accepts (outside of the "trip" hash)
+**Other Attributes** (outside of the "trip" hash)
 * mode _array_ [OPTIONAL] an array of strings, defaults to all modes. Accepts "paratransit", "transit", "taxi", "uber", "walk", "bicycle", "car".
 
-Location Hash Attributes:
+**Location Hash Attributes**
 * lat _float_ [REQUIRED]
 * lng _float_ [REQUIRED]
 * name _string_ [OPTIONAL]
@@ -123,8 +123,23 @@ Location Hash Attributes:
 
 #### Legacy Plan Request
 
+**General Attributes**
+trip_purpose _string_
+itinerary_requests _array of trip requests_
 
-### 1. Select Itinerary
+**Trip Request Attributes**
+start_location Google Place
+end_location: Google Place
+trip_time ISO8601 DateTime
+departure_type string (valid values are ‘arrive’, ‘depart’)
+max_walk_miles (optional) float Maximum distance the traveler is willing to walk. 2 Miles is default.
+max bicycle_miles (optional) float Maximum distance the traveler is willing to bike. 5 miles is default.
+max_walk_seconds (optional) integer Maximum time the traveler is willing to walk. Infinity is default.
+walk_mph (optional) float Traveler's walking speed in MPH (Used to calculate maximum distance when max_walk_seconds is specified. Also sent to OpenTripPlanner to determine trip times. Default is 3MPH. For travelers with a walking speed set in their profiles, this parameter will overwrite that parameter for the given trip.
+num_itineraries (optional) integer The maximum number of itineraries to be returned from OTP. The default is 3.
+modes (optional) array an array of strings for the modes that you want returned. For example ['mode_transit', 'mode_taxi', 'mode_paratransit', 'mode_bicycle', 'mode_bicycle_transit']. If modes is NULL, mode_transit, and mode_paratransit will be the default.
+
+### 2. Select Itinerary
 
 #### Description
 
@@ -163,7 +178,7 @@ Save itineraries to My Trips
 
 Error Message
 
-## 2. Cancel/Unselect Itineraries
+## 3. Cancel/Unselect Itineraries
 
 ### Description
 
@@ -200,7 +215,7 @@ Cancel 1 or more booked/selected itineraries
 * itinerary_id _int_
 * success _boolean_
 
-## 3. Get Past Trips
+## 4. Get Past Trips
 
 ### Description
 
