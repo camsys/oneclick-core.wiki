@@ -71,6 +71,59 @@ Note 2: %25 is the URL code for the % sign.
 
 ## II Trips
 
+### 1. Plan
+
+#### Description
+
+Plan a trip, receiving back an array of possible itineraries and other associated information.
+
+#### URL
+
+    POST /api/v1/itineraries/plan
+    POST /api/v1/trips
+
+#### Simplified Plan Request
+
+Trip Attributes (must be wrapped in a "trip" hash)
+* origin_attributes _location_hash_ [REQUIRED] see below for details
+* destination_attributes _location_hash_ [REQUIRED] see below for details
+* arrive_by _boolean_ [OPTIONAL] defaults to false
+* trip_time _iso8601 time_ [OPTIONAL] defaults to current date/time
+
+In addition, accepts (outside of the "trip" hash)
+* mode _array_ [OPTIONAL] an array of strings, defaults to all modes. Accepts "paratransit", "transit", "taxi", "uber", "walk", "bicycle", "car".
+
+Location Hash Attributes:
+* lat _float_ [REQUIRED]
+* lng _float_ [REQUIRED]
+* name _string_ [OPTIONAL]
+* street_number _string_ [OPTIONAL]
+* route _string_ [OPTIONAL]
+* city _string_ [OPTIONAL]
+* state _string_ [OPTIONAL]
+* zip _string_ [OPTIONAL]
+
+**Example**
+
+{
+	"trip": {
+		"origin_attributes":{
+			"lat":42.369075,
+			"lng":-71.112259
+		},
+		"destination_attributes":{
+			"lat":42.358058,
+			"lng":-71.057109
+		},
+		"arrive_by": true,
+		"trip_time": "2017-04-21T14:12:00.843-04:00"
+	},
+	"modes": ["paratransit", "transit", "walk"]
+}
+
+#### Legacy Plan Request
+
+
 ### 1. Select Itinerary
 
 #### Description
