@@ -69,6 +69,26 @@ Note 2: %25 is the URL code for the % sign.
 * page _int_
 * recordcount _int_ (count of all records matching criteria)
 
+### 2. Recent Places
+
+#### Description
+
+Get the 4 most recently used places for a logged in user.
+
+#### URL
+
+GET /api/v1/places/recent
+
+#### Request
+
+Include the following Parameters in the request header
+* X-User-Token
+* X-User-Email
+
+#### Results
+
+An array of the 4 most recent places.
+
 ## II Trips
 
 ### 1. Plan
