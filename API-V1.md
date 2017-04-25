@@ -89,7 +89,7 @@ You may include an optional count query parameter. If not included, will default
 
 #### Results
 
-An array of the most recent places.
+An array of the most recent places, under the "places" key.
 
 ## II Trips
 
