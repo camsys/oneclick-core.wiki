@@ -12,6 +12,10 @@ OneClickCore uses the [[JSend Specification|https://labs.omniti.com/labs/jsend]]
      }
 }
 {
+    "status" : "fail",
+    "data" : { "title" : "A title is required" }
+}
+{
     "status" : "error",
     "message" : "Unable to communicate with database"
 }
