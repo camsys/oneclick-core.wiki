@@ -87,6 +87,20 @@ Include the following Parameters in the request header
 
 #### Results
 
+A successful plan response will return the following attributes:
+
+* id _integer_
+* trip_id _integer_
+* user_id _integer_
+* arrive_by _boolean_
+* trip_time _iso8601 datetime_
+* accommodations _array of accommodation hashes_
+* characteristics _array of eligibility hashes_
+* purposes _array of purpose hashes_
+* origin _place hash_
+* destination _place hash_
+* itineraries _array of itinerary hashes_
+
 An array of the 4 most recent places.
 
 ## II Trips
@@ -154,6 +168,8 @@ Plan a trip, receiving back an array of possible itineraries and other associate
 * departure_type _string_ [OPTIONAL] (valid values are ‘arrive’, ‘depart’)
 * mode _array_ [OPTIONAL] an array of strings, defaults to all modes. Accepts "paratransit", "transit", "taxi", "uber", "walk", "bicycle", "car".
 
+#### Results
+
 ### 2. Select Itinerary
 
 #### Description
@@ -193,17 +209,17 @@ Save itineraries to My Trips
 
 Error Message
 
-## 3. Cancel/Unselect Itineraries
+### 3. Cancel/Unselect Itineraries
 
-### Description
+#### Description
 
 Cancel 1 or more booked/selected itineraries
 
-### URL
+#### URL
 
     POST /api/v1/itineraries/cancel
 
-### Request
+#### Request
 
 **Include the following Parameters in the url**	
 
@@ -223,16 +239,16 @@ Cancel 1 or more booked/selected itineraries
       ]
     }
 
-### Results
+#### Results
 
 * cancellation_results _array_ Array of results for each requested cancellation
 * trip_id _int_
 * itinerary_id _int_
 * success _boolean_
 
-## 4. Get Past Trips
+### 4. Get Past Trips
 
-### Description
+#### Description
 
 Get past trips for a traveler. Passing a max_results=N will limit the results to the N most recent trips planned. By default, N=10. Trips are return in descending order by date.
 
@@ -240,12 +256,12 @@ Get past trips for a traveler. Passing a max_results=N will limit the results to
 
     GET api/v1/trips/past_trips
 
-### Request
+#### Request
 
 Include authentication headers with request. Include the following query parameters in the request:
 * max_results _int_ (optional) the maximum number of trips to return.  The default is 10
 
-### Results
+#### Results
 
 A trips array will be returned. Each trip will contain a hash of 1 itinerary. (return trip itinerary deprecated)
 
@@ -284,22 +300,22 @@ Each itinerary hash will contain the following information
 * walk_distance _null_ (DEPRECATED)
 * walk_time _float_ (total walk time in seconds)
 
-## 4. Get Future Trips
+### 4. Get Future Trips
 
-### Description
+#### Description
 
 Get all the upcoming trips for a traveler. Passing a max_results=N will limit the results to the next N trips scheduled. By default, N=10. Trips are return in ascending order by date.
 
-### URL
+#### URL
 
     GET api/v1/trips/future_trips
 
-### Request
+#### Request
 
 Include authentication headers with request. Include the following query parameters in the request:
 * max_results _int_ (optional) the maximum number of trips to return.  The default is 10
 
-### Results
+#### Results
 
 See past trips results, above.
 
@@ -316,7 +332,7 @@ Creates a new user in the system.
 
 POST /api/v1/sign_up 
 
-### Request
+#### Request
 
 **Include the following Parameters**	
 
