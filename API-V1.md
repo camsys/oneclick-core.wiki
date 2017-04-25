@@ -73,11 +73,11 @@ Note 2: %25 is the URL code for the % sign.
 
 #### Description
 
-Get the 4 most recently used places for a logged in user.
+Get the most recently used places for a logged in user. Defaults to 20 places, but you can specify a count of places to return.
 
 #### URL
 
-GET /api/v1/places/recent
+GET /api/v1/places/recent?count=20
 
 #### Request
 
@@ -85,9 +85,11 @@ Include the following Parameters in the request header
 * X-User-Token
 * X-User-Email
 
+You may include an optional count query parameter. If not included, will default to 20.
+
 #### Results
 
-An array of the 4 most recent places.
+An array of the most recent places.
 
 ## II Trips
 
