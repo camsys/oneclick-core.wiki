@@ -6,8 +6,8 @@ OneClickCore uses the [[JSend Specification|https://labs.omniti.com/labs/jsend]]
 **examples**
 ```
 {
-    status : "success",
-    data : {
+    "status": "success",
+    "data": {
         "post" : { "id" : 1, "title" : "A blog post", "body" : "Some useful content" }
      }
 }
