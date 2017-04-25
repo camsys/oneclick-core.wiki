@@ -87,20 +87,6 @@ Include the following Parameters in the request header
 
 #### Results
 
-A successful plan response will return the following attributes:
-
-* id _integer_
-* trip_id _integer_
-* user_id _integer_
-* arrive_by _boolean_
-* trip_time _iso8601 datetime_
-* accommodations _array of accommodation hashes_
-* characteristics _array of eligibility hashes_
-* purposes _array of purpose hashes_
-* origin _place hash_
-* destination _place hash_
-* itineraries _array of itinerary hashes_
-
 An array of the 4 most recent places.
 
 ## II Trips
@@ -169,6 +155,20 @@ Plan a trip, receiving back an array of possible itineraries and other associate
 * mode _array_ [OPTIONAL] an array of strings, defaults to all modes. Accepts "paratransit", "transit", "taxi", "uber", "walk", "bicycle", "car".
 
 #### Results
+
+A successful plan response will return the following attributes:
+
+* id _integer_
+* trip_id _integer_
+* user_id _integer_
+* arrive_by _boolean_
+* trip_time _iso8601 datetime_
+* accommodations _array of accommodation hashes_
+* characteristics _array of eligibility hashes_
+* purposes _array of purpose hashes_
+* origin _place hash_
+* destination _place hash_
+* itineraries _array of itinerary hashes_
 
 ### 2. Select Itinerary
 
