@@ -32,7 +32,7 @@ Leave rating and/or comments for a particular transportation service, or the pro
 
 ### Request
 
-Must include X-User-Email and X-User-Token headers to leave feedback.
+May include X-User-Email and X-User-Token headers to associate feedback with the logged-in user.
 
 Request body may include the following parameters, wrapped in a "feedback" object:
 
@@ -40,6 +40,8 @@ Request body may include the following parameters, wrapped in a "feedback" objec
 * feedbackable_type _str_ Should say "Service", or null if leaving general feedback
 * rating _int_ between 0 and 5, or null if no rating is given
 * comment _text_
+* email _str_
+* phone _str_
 
 ### Response
 
