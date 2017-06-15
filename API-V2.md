@@ -1,1 +1,48 @@
-# [[User Authentication]]
+# API Documentation Table of Contents
+1. [[General API Notes|API-V2#general-api-notes]]
+1. [[Feedback|API-V2#feedback]]
+
+# General API Notes
+
+## Format of URL
+
+    <base_url>/api/v1/<object>/<method>
+
+## Authentication
+
+In order to make trip requests, save personal POIs and other actions that require a user to be logged in a X-User-Email and X-User-Token must be passed along with the request as a header. 
+
+Example: 
+
+    --header "X-User-Email: dedwards@camsys.com" --header "X-User-Token: vEUuxxx5zH9Z1wgZQ7PU"
+
+If these headers are not provided, then it is assumed that a guest users is making the request.
+
+# Feedback
+
+## 1. Create Feedback
+
+### Description
+
+Leave rating and/or comments for a particular transportation service, or the program in general.
+
+### URL
+
+    POST api/v1/feedbacks
+
+### Request
+
+Must include X-User-Email and X-User-Token headers to leave feedback.
+
+Request body may include the following parameters, wrapped in a "feedback" object:
+
+* feedbackable_id _int_ ID of the service to lead feedback for, or null if leaving general feedback
+* feedbackable_type _str_ Should say "Service", or null if leaving general feedback
+* rating _int_ between 0 and 5, or null if no rating is given
+* comment _text_
+
+### Response
+
+Will receive a 200 response on successful creation of feedback, or a failure/error response code otherwise.
+
+
