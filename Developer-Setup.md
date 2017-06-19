@@ -28,13 +28,19 @@ Install Ruby
 ```
 rbenv install 2.4.0
 ruby -v
+
 ```
 2. Clone It
 CD into your projects folder
 
 git clone <the project>
 
+cd oneclick-core
+rbenv local 2.4.0 #Tells this project to use ruby 2.4.0
+
 2. 
+Ensure postgres is running
+
 ```
 rake db:create
 rake db:migrate
