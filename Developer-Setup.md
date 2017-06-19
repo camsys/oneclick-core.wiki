@@ -45,6 +45,12 @@ bundle install
 4. 
 Ensure postgres is running before executing the following command.
 
+Optional:
+alias start-psql='pg_ctl -D /usr/local/var/postgres -l /usr/local/var/postgres/server.log start'
+alias stop-psql='pg_ctl -D /usr/local/var/postgres stop -s -m fast'
+
 ```
 rake db:setup
 ```
+
+5. Rails s 
