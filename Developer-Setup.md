@@ -26,27 +26,52 @@ rbenv install 2.4.0
 ruby -v
 
 ```
-2. Clone It
-CD into your projects folder
+## 2. Clone the Project
+```
+git clone https://github.com/camsys/oneclick-core.git
+```
 
-git clone <the project>
-
+## 3.
+Setup rbenv to default to ruby 2.4.0
+```
 cd oneclick-core
-rbenv local 2.4.0 #Tells this project to use ruby 2.4.0
-
-3.
+rbenv local 2.4.0
+``` 
+## 4.
+Install bundler and install gems.
+``` 
 gem install bundler
 bundle install
+```
 
-4. 
-Ensure postgres is running before executing the following command.
+## 5. 
+Create your databases.
 
-Optional:
+Note: Ensure postgres is running before executing the following command.
+Optional: Set postgres to turn on at startup
+```
 alias start-psql='pg_ctl -D /usr/local/var/postgres -l /usr/local/var/postgres/server.log start'
 alias stop-psql='pg_ctl -D /usr/local/var/postgres stop -s -m fast'
-
+```
+This creates your development database, loads the schema, and populates seed data.
 ```
 rake db:setup
 ```
+Optional: Add sample data to your development setup.
+```
+rake db:sample:all
+```
 
-5. Rails s 
+## 5. Start Your Server
+
+```
+rails s
+```
+
+Open a browser and go to `localhost:3000`. 
+
+Login with
+```
+email: admin@oneclick.com
+pword: welcome1
+```
