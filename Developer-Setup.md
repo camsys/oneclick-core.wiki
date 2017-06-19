@@ -31,21 +31,21 @@ ruby -v
 git clone https://github.com/camsys/oneclick-core.git
 ```
 
-## 3.
+## 3. Setup rbenv
 Setup rbenv to default to ruby 2.4.0
 ```
 cd oneclick-core
 rbenv local 2.4.0
 ``` 
-## 4.
+## 4. Install Bundler and Gems
 Install bundler and install gems.
 ``` 
 gem install bundler
 bundle install
 ```
 
-## 5. 
-Create your databases.
+## 5. Create Your Database
+Create your database.
 
 Note: Ensure postgres is running before executing the following command.
 Optional: Set postgres to turn on at startup
@@ -62,7 +62,7 @@ Optional: Add sample data to your development setup.
 rake db:sample:all
 ```
 
-## 5. Start Your Server
+## 6. Start Your Server
 
 ```
 rails s
