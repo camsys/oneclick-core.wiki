@@ -1,6 +1,11 @@
 # How to Set Up 1-Click Locally
 
-1. Install Dependencies (FILL IN)
+1. Install Dependencies 
+
+postgres
+ruby 2.4.0
+git
+
 
 2. 
 ```
