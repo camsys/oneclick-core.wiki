@@ -1,7 +1,7 @@
 # How to Set Up 1-Click Locally
 
 ## 1. Prerequisites
-
+The following need to be installed.
 + git
 + postgres
 + postgis
@@ -11,14 +11,7 @@
 Install all of your prequisites using [homebrew](http://brew.sh/)
 
 ```
-brew install git postgres postgis
-```
-
-Install Ruby and rbenv
-
-Install rbenv
-```
-brew install rbenv ruby-build
+brew install git postgres postgis rbenv ruby-build
 ```
 
 Add rbenv to bash so that it loads every time you open a terminal
