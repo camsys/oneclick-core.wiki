@@ -38,11 +38,13 @@ git clone <the project>
 cd oneclick-core
 rbenv local 2.4.0 #Tells this project to use ruby 2.4.0
 
-2. 
-Ensure postgres is running
+3.
+gem install bundler
+bundle install
+
+4. 
+Ensure postgres is running before executing the following command.
 
 ```
-rake db:create
-rake db:migrate
-rake db:sample:all
+rake db:setup
 ```
