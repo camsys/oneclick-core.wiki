@@ -39,7 +39,7 @@ Request body may include the following parameters, wrapped in a "feedback" objec
 * feedbackable_id _int_ ID of the service to lead feedback for, or null if leaving general feedback
 * feedbackable_type _str_ Should say "Service", or null if leaving general feedback
 * rating _int_ between 0 and 5, or null if no rating is given
-* comment _text_
+* review _text_
 * email _str_
 * phone _str_
 
