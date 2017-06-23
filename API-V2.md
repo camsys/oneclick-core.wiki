@@ -1,9 +1,9 @@
 # API Documentation Table of Contents
-0.   [[General API Notes|API-V2#general-api-notes]]
+1. [[General API Notes|API-V2#general-api-notes]]
 1. [[Feedback|API-V2#feedback]]
-1. [[Stomping Grounds|API-V2#2-stomping-grounds]]
+1. [[Stomping Grounds|API-V2#stomping-grounds]]
 
-# 0. General API Notes
+# General API Notes
 
 ## Format of URL
 
@@ -48,6 +48,8 @@ Request body may include the following parameters, wrapped in a "feedback" objec
 
 Will receive a 200 response on successful creation of feedback, or a failure/error response code otherwise.
 
-## 2. Stomping Grounds
+# Stomping Grounds
+
+## 1. Get Index of Stomping Grounds
 
 
