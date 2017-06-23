@@ -222,9 +222,7 @@ Example request params for creating a new stomping ground:
 
 ### Response
 
-**200** Successfully deleted the stomping ground.
-
-**404** No stomping ground found with that ID.
+**200** Successfully created the stomping ground.
 
 
 
