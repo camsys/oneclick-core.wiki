@@ -7,7 +7,7 @@
 
 ## Format of URL
 
-    <base_url>/api/v1/<object>/<method>
+    <base_url>/api/v2/<object>/<method>
 
 ## Authentication
 
@@ -29,7 +29,7 @@ Leave rating and/or comments for a particular transportation service, or the pro
 
 ### URL
 
-    POST api/v1/feedbacks
+    POST api/v2/feedbacks
 
 ### Request
 
@@ -51,5 +51,19 @@ Will receive a 200 response on successful creation of feedback, or a failure/err
 # Stomping Grounds
 
 ## 1. Get Index of Stomping Grounds
+
+### Description
+
+Get a list of a user's stomping grounds.  This is also known as a personal address list (PAL).
+
+### URL
+
+    GET api/v2/stomping_grounds
+
+### Request
+
+**MUST** include X-User-Email and X-User-Token headers.
+
+
 
 
