@@ -64,6 +64,172 @@ Get a list of a user's stomping grounds.  This is also known as a personal addre
 
 **MUST** include X-User-Email and X-User-Token headers.
 
+### Response
+
+Includes an array of stomping grounds.  Like all places, stomping grounds are returned using the Google Place format.
+
+Example Response:
+
+```
+{
+    "status": "success",
+    "data": [
+        {
+            "id": 34,
+            "name": "Home",
+            "address_components": [
+                {
+                    "long_name": "17",
+                    "short_name": "17",
+                    "types": [
+                        "street_number"
+                    ]
+                },
+                {
+                    "long_name": "Park Avenue",
+                    "short_name": "Park Avenue",
+                    "types": [
+                        "route"
+                    ]
+                },
+                {
+                    "long_name": "Somerville",
+                    "short_name": "Somerville",
+                    "types": [
+                        "locality",
+                        "political"
+                    ]
+                },
+                {
+                    "long_name": "02144",
+                    "short_name": "02144",
+                    "types": [
+                        "postal_code"
+                    ]
+                },
+                {
+                    "long_name": "MA",
+                    "short_name": "MA",
+                    "types": [
+                        "administrative_area_level_1",
+                        "political"
+                    ]
+                }
+            ],
+            "formatted_address": "17 Park Avenue, Somerville, MA 02144",
+            "geometry": {
+                "location": {
+                    "lat": 42.39827,
+                    "lng": -71.122898
+                }
+            }
+        },
+        {
+            "id": 35,
+            "name": "Work",
+            "address_components": [
+                {
+                    "long_name": "101",
+                    "short_name": "101",
+                    "types": [
+                        "street_number"
+                    ]
+                },
+                {
+                    "long_name": "Station Landing",
+                    "short_name": "Station Landing",
+                    "types": [
+                        "route"
+                    ]
+                },
+                {
+                    "long_name": "Medford",
+                    "short_name": "Medford",
+                    "types": [
+                        "locality",
+                        "political"
+                    ]
+                },
+                {
+                    "long_name": "02155",
+                    "short_name": "02155",
+                    "types": [
+                        "postal_code"
+                    ]
+                },
+                {
+                    "long_name": "MA",
+                    "short_name": "MA",
+                    "types": [
+                        "administrative_area_level_1",
+                        "political"
+                    ]
+                }
+            ],
+            "formatted_address": "101 Station Landing, Medford, MA 02155",
+            "geometry": {
+                "location": {
+                    "lat": 42.401697,
+                    "lng": -71.081818
+                }
+            }
+        },
+        {
+            "id": 36,
+            "name": "I Changed This",
+            "address_components": [
+                {
+                    "long_name": "17",
+                    "short_name": "17",
+                    "types": [
+                        "street_number"
+                    ]
+                },
+                {
+                    "long_name": "Park Avenue",
+                    "short_name": "Park Avenue",
+                    "types": [
+                        "route"
+                    ]
+                },
+                {
+                    "long_name": "Somerville",
+                    "short_name": "Somerville",
+                    "types": [
+                        "locality",
+                        "political"
+                    ]
+                },
+                {
+                    "long_name": "02144",
+                    "short_name": "02144",
+                    "types": [
+                        "postal_code"
+                    ]
+                },
+                {
+                    "long_name": "MA",
+                    "short_name": "MA",
+                    "types": [
+                        "administrative_area_level_1",
+                        "political"
+                    ]
+                }
+            ],
+            "formatted_address": "17 Park Avenue, Somerville, MA 02144",
+            "geometry": {
+                "location": {
+                    "lat": 42.39827,
+                    "lng": -71.122898
+                }
+            }
+        }
+    ]
+}
+```
+
+
+
 
 
 
