@@ -1,5 +1,5 @@
 # API Documentation Table of Contents
-1. [[General API Notes|API-V2#general-api-notes]]
+0.   [[General API Notes|API-V2#general-api-notes]]
 1. [[Feedback|API-V2#feedback]]
 1. [[Stomping Grounds|API-V2#2-stomping-grounds]]
 
