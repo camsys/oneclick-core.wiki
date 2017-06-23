@@ -129,6 +129,26 @@ Example Response:
 }
 ```
 
+## 2. Delete a Stomping Ground
+
+### Description
+
+Delete a user's stomping ground from his/her personal address list.
+
+### URL
+
+    DELETE api/v2/stomping_grounds/<id>
+
+### Request
+
+**MUST** include X-User-Email and X-User-Token headers.
+
+### Response
+
+**200** Successfully deleted the stomping ground.
+**404** No stomping ground found with that ID.
+
+
 
 
 
