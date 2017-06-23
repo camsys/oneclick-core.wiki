@@ -224,6 +224,84 @@ Example request params for creating a new stomping ground:
 
 **200** Successfully created the stomping ground.
 
+## 4. Update a Stomping Ground
+
+### Description
+
+Update an existing stomping ground for a user.
+
+### URL
+
+    PUT api/v2/stomping_grounds/<id>
+
+### Request
+
+**MUST** include X-User-Email and X-User-Token headers.
+
+The stomping ground info should be passed in the Google Place format.
+
+Example request params for creating a new stomping ground:
+
+```
+{
+  "stomping_ground": {
+    "name": "Doctor",
+    "address_components": [
+      {
+        "long_name": "17",
+        "short_name": "17",
+        "types": [
+          "street_number"
+        ]
+      },
+      {
+        "long_name": "Park Avenue",
+        "short_name": "Park Avenue",
+        "types": [
+          "route"
+        ]
+      },
+      {
+        "long_name": "Somerville",
+        "short_name": "Somerville",
+        "types": [
+          "locality",
+          "political"
+        ]
+      },
+      {
+        "long_name": "02144",
+        "short_name": "02144",
+        "types": [
+          "postal_code"
+        ]
+      },
+      {
+        "long_name": "MA",
+        "short_name": "MA",
+        "types": [
+          "administrative_area_level_1",
+          "political"
+        ]
+      }
+    ],
+    "formatted_address": "17 Park Avenue, Somerville, MA 02144",
+    "geometry": {
+      "location": {
+        "lat": 42.39827,
+        "lng": -71.122898
+      }
+    }
+  }
+}
+```
+
+### Response
+
+**200** Successfully created the stomping ground.
+
+**404** Unable to find a stomping ground with that ID.
+
 
 
 
