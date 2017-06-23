@@ -72,60 +72,59 @@ Example Response:
 
 ```
 {
-    "status": "success",
-    "data": [
+  "status": "success",
+  "data": [
+    {
+      "id": 35,
+      "name": "Work",
+      "address_components": [
         {
-            "id": 35,
-            "name": "Work",
-            "address_components": [
-                {
-                    "long_name": "101",
-                    "short_name": "101",
-                    "types": [
-                        "street_number"
-                    ]
-                },
-                {
-                    "long_name": "Station Landing",
-                    "short_name": "Station Landing",
-                    "types": [
-                        "route"
-                    ]
-                },
-                {
-                    "long_name": "Medford",
-                    "short_name": "Medford",
-                    "types": [
-                        "locality",
-                        "political"
-                    ]
-                },
-                {
-                    "long_name": "02155",
-                    "short_name": "02155",
-                    "types": [
-                        "postal_code"
-                    ]
-                },
-                {
-                    "long_name": "MA",
-                    "short_name": "MA",
-                    "types": [
-                        "administrative_area_level_1",
-                        "political"
-                    ]
-                }
-            ],
-            "formatted_address": "101 Station Landing, Medford, MA 02155",
-            "geometry": {
-                "location": {
-                    "lat": 42.401697,
-                    "lng": -71.081818
-                }
-            }
+          "long_name": "101",
+          "short_name": "101",
+          "types": [
+            "street_number"
+          ]
+        },
+        {
+          "long_name": "Station Landing",
+          "short_name": "Station Landing",
+          "types": [
+            "route"
+          ]
+        },
+        {
+          "long_name": "Medford",
+          "short_name": "Medford",
+          "types": [
+            "locality",
+            "political"
+          ]
+        },
+        {
+          "long_name": "02155",
+          "short_name": "02155",
+          "types": [
+            "postal_code"
+          ]
+        },
+        {
+          "long_name": "MA",
+          "short_name": "MA",
+          "types": [
+            "administrative_area_level_1",
+            "political"
+          ]
         }
-       
-    ]
+      ],
+      "formatted_address": "101 Station Landing, Medford, MA 02155",
+      "geometry": {
+        "location": {
+          "lat": 42.401697,
+          "lng": -71.081818
+        }
+      }
+    }
+  ]
 }
 ```
 
@@ -142,6 +141,84 @@ Delete a user's stomping ground from his/her personal address list.
 ### Request
 
 **MUST** include X-User-Email and X-User-Token headers.
+
+### Response
+
+**200** Successfully deleted the stomping ground.
+
+**404** No stomping ground found with that ID.
+
+## 3. Create a Stomping Ground
+
+### Description
+
+Create a stomping ground for a user.
+
+### URL
+
+    POST api/v2/stomping_grounds
+
+### Request
+
+**MUST** include X-User-Email and X-User-Token headers.
+
+The stomping ground info should be passed in the Google Place format.
+
+Example request params for creating a new stomping ground:
+
+```
+{
+  "stomping_ground": {
+    "name": "Doctor",
+    "address_components": [
+      {
+        "long_name": "17",
+        "short_name": "17",
+        "types": [
+          "street_number"
+        ]
+      },
+      {
+        "long_name": "Park Avenue",
+        "short_name": "Park Avenue",
+        "types": [
+          "route"
+        ]
+      },
+      {
+        "long_name": "Somerville",
+        "short_name": "Somerville",
+        "types": [
+          "locality",
+          "political"
+        ]
+      },
+      {
+        "long_name": "02144",
+        "short_name": "02144",
+        "types": [
+          "postal_code"
+        ]
+      },
+      {
+        "long_name": "MA",
+        "short_name": "MA",
+        "types": [
+          "administrative_area_level_1",
+          "political"
+        ]
+      }
+    ],
+    "formatted_address": "17 Park Avenue, Somerville, MA 02144",
+    "geometry": {
+      "location": {
+        "lat": 42.39827,
+        "lng": -71.122898
+      }
+    }
+  }
+}
+```
 
 ### Response
 
