@@ -146,6 +146,7 @@ Delete a user's stomping ground from his/her personal address list.
 ### Response
 
 **200** Successfully deleted the stomping ground.
+
 **404** No stomping ground found with that ID.
 
 
