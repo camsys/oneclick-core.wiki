@@ -3,7 +3,7 @@
 1. [[Feedback|API-V2#feedback]]
 1. [[Stomping Grounds|API-V2#2-stomping-grounds]]
 
-# General API Notes
+# 0. General API Notes
 
 ## Format of URL
 
