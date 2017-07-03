@@ -1,6 +1,7 @@
 # API Documentation Table of Contents
 1. [[General API Notes|API-V2#general-api-notes]]
 1. [[Feedback|API-V2#feedback]]
+1. [[Places|API-v2#places]]
 1. [[Stomping Grounds|API-V2#stomping-grounds]]
 
 # General API Notes
@@ -47,6 +48,88 @@ Request body may include the following parameters, wrapped in a "feedback" objec
 ### Response
 
 Will receive a 200 response on successful creation of feedback, or a failure/error response code otherwise.
+
+# Places
+
+## 1. Search for PLaces
+
+### Description
+
+Pass in a search string and find all landmarks and stomping grounds that match the string.
+
+### URL
+
+    GET api/v2/places?name=<string>
+
+_note:_ The search string looks for exact matches. If you want to include non-exact matches include the _%_ as a wildcard.  
+
+### Request
+
+**OPTIONALYL** includes X-User-Email and X-User-Token headers. If these headers are present, the search will search over the user's stomping grounds, otherwise the search will only search over landmarks.
+
+### Response
+
+Includes an array of landmarks and stomping grounds.  Results are returned using the Google Place format.
+
+Example Response:
+
+```
+{
+  "status": "success",
+  "data": [
+    {
+      "id": 35,
+      "name": "Work",
+      "address_components": [
+        {
+          "long_name": "101",
+          "short_name": "101",
+          "types": [
+            "street_number"
+          ]
+        },
+        {
+          "long_name": "Station Landing",
+          "short_name": "Station Landing",
+          "types": [
+            "route"
+          ]
+        },
+        {
+          "long_name": "Medford",
+          "short_name": "Medford",
+          "types": [
+            "locality",
+            "political"
+          ]
+        },
+        {
+          "long_name": "02155",
+          "short_name": "02155",
+          "types": [
+            "postal_code"
+          ]
+        },
+        {
+          "long_name": "MA",
+          "short_name": "MA",
+          "types": [
+            "administrative_area_level_1",
+            "political"
+          ]
+        }
+      ],
+      "formatted_address": "101 Station Landing, Medford, MA 02155",
+      "geometry": {
+        "location": {
+          "lat": 42.401697,
+          "lng": -71.081818
+        }
+      }
+    }
+  ]
+}
+```
 
 # Stomping Grounds
 
