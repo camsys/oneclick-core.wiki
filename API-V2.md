@@ -247,6 +247,8 @@ Create a stomping ground for a user.
 
 The stomping ground info should be passed in the Google Place format.
 
+**MUST** include Lat/Lng
+
 Example request params for creating a new stomping ground:
 
 ```
@@ -322,6 +324,8 @@ Update an existing stomping ground for a user.
 **MUST** include X-User-Email and X-User-Token headers.
 
 The stomping ground info should be passed in the Google Place format.
+
+**MUST** include Lat/Lng
 
 Example request params for creating a new stomping ground:
 
