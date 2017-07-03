@@ -51,7 +51,7 @@ Will receive a 200 response on successful creation of feedback, or a failure/err
 
 # Places
 
-## 1. Search for PLaces
+## 1. Search for Places
 
 ### Description
 
@@ -65,7 +65,7 @@ _note:_ The search string looks for exact matches. If you want to include non-ex
 
 ### Request
 
-**OPTIONALYL** includes X-User-Email and X-User-Token headers. If these headers are present, the search will search over the user's stomping grounds, otherwise the search will only search over landmarks.
+**OPTIONALLY** includes X-User-Email and X-User-Token headers. If these headers are present, the search will search over the user's stomping grounds, otherwise the search will only search over landmarks.
 
 ### Response
 
