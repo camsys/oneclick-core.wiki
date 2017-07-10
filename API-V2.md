@@ -1,5 +1,6 @@
 # API Documentation Table of Contents
 1. [[General API Notes|API-V2#general-api-notes]]
+1. [[Agencies|API-V2#agencies]]
 1. [[Feedback|API-V2#feedback]]
 1. [[Places|API-v2#places]]
 1. [[Stomping Grounds|API-V2#stomping-grounds]]
@@ -19,6 +20,57 @@ Example:
     --header "X-User-Email: dedwards@camsys.com" --header "X-User-Token: vEUuxxx5zH9Z1wgZQ7PU"
 
 If these headers are not provided, then it is assumed that a guest users is making the request.
+
+# Agencies
+
+## 1. Get Agencies
+
+### Descriptions
+
+Returns a list of all agencies, optionally filtered by agency type ("transportation" or "partner").
+
+### URL
+
+    GET api/v2/agencies
+
+### Request
+
+URL may include the following query strings:
+
+* type _str_ Either "transportation" or "partner" [OPTIONAL]
+
+### Response
+
+Successful response will receive a 200 code and a list of agencies JSON, for example:
+```
+{
+    "status": "success",
+    "data": {
+        "agencies": [
+            {
+                "id": 1,
+                "name": "Test Transpo Agency",
+                "type": "TransportationAgency",
+                "logo": "http://localhost:3000/uploads/transportation_agency/logo/1/thumb_parrot.gif",
+                "phone": "555-555-5555",
+                "email": "email@email.email",
+                "url": "http://www.testsite.org",
+                "description": null
+            }
+            {
+                "id": 9,
+                "name": "Test Partner Agency",
+                "type": "PartnerAgency",
+                "logo": "http://localhost:3000/uploads/partner_agency/logo/9/thumb_parrot.gif",
+                "phone": "(555)555-5555",
+                "email": "test_partner_agency@oneclick.com",
+                "url": "http://www.test-partner-agency-url.gov",
+                "description": null
+            }
+        ]
+    }
+}
+```
 
 # Feedback
 
