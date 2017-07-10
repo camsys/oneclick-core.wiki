@@ -75,59 +75,111 @@ Example Response:
 
 ```
 {
-  "status": "success",
-  "data": { "places": [
-    {
-      "id": 35,
-      "name": "Work",
-      "address_components": [
-        {
-          "long_name": "101",
-          "short_name": "101",
-          "types": [
-            "street_number"
-          ]
-        },
-        {
-          "long_name": "Station Landing",
-          "short_name": "Station Landing",
-          "types": [
-            "route"
-          ]
-        },
-        {
-          "long_name": "Medford",
-          "short_name": "Medford",
-          "types": [
-            "locality",
-            "political"
-          ]
-        },
-        {
-          "long_name": "02155",
-          "short_name": "02155",
-          "types": [
-            "postal_code"
-          ]
-        },
-        {
-          "long_name": "MA",
-          "short_name": "MA",
-          "types": [
-            "administrative_area_level_1",
-            "political"
-          ]
-        }
-      ],
-      "formatted_address": "101 Station Landing, Medford, MA 02155",
-      "geometry": {
-        "location": {
-          "lat": 42.401697,
-          "lng": -71.081818
-        }
-      }
+    "status": "success",
+    "data": {
+        "places": [
+            {
+                "address_components": [
+                    {
+                        "long_name": "101",
+                        "short_name": "101",
+                        "types": [
+                            "street_number"
+                        ]
+                    },
+                    {
+                        "long_name": "Station Landing",
+                        "short_name": "Station Landing",
+                        "types": [
+                            "route"
+                        ]
+                    },
+                    {
+                        "long_name": "Medford",
+                        "short_name": "Medford",
+                        "types": [
+                            "locality",
+                            "political"
+                        ]
+                    },
+                    {
+                        "long_name": "02155",
+                        "short_name": "02155",
+                        "types": [
+                            "postal_code"
+                        ]
+                    },
+                    {
+                        "long_name": "MA",
+                        "short_name": "MA",
+                        "types": [
+                            "administrative_area_level_1",
+                            "political"
+                        ]
+                    }
+                ],
+                "formatted_address": "101 Station Landing",
+                "geometry": {
+                    "location": {
+                        "lat": "42.401697",
+                        "lng": "-71.081818"
+                    }
+                },
+                "id": 1,
+                "name": "Work"
+            },
+            {
+                "address_components": [
+                    {
+                        "long_name": "101",
+                        "short_name": "101",
+                        "types": [
+                            "street_number"
+                        ]
+                    },
+                    {
+                        "long_name": "Station Landing",
+                        "short_name": "Station Landing",
+                        "types": [
+                            "route"
+                        ]
+                    },
+                    {
+                        "long_name": "Medford",
+                        "short_name": "Medford",
+                        "types": [
+                            "locality",
+                            "political"
+                        ]
+                    },
+                    {
+                        "long_name": "02155",
+                        "short_name": "02155",
+                        "types": [
+                            "postal_code"
+                        ]
+                    },
+                    {
+                        "long_name": "MA",
+                        "short_name": "MA",
+                        "types": [
+                            "administrative_area_level_1",
+                            "political"
+                        ]
+                    }
+                ],
+                "formatted_address": "101 Station Landing",
+                "geometry": {
+                    "location": {
+                        "lat": "42.401697",
+                        "lng": "-71.081818"
+                    }
+                },
+                "id": 2,
+                "name": "Work"
+            }
+        ]
     }
-  ] }
 }
 ```
 
