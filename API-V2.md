@@ -76,7 +76,7 @@ Example Response:
 ```
 {
   "status": "success",
-  "data": [
+  "data": { "places": [
     {
       "id": 35,
       "name": "Work",
@@ -127,7 +127,7 @@ Example Response:
         }
       }
     }
-  ]
+  ] }
 }
 ```
 
@@ -156,7 +156,8 @@ Example Response:
 ```
 {
   "status": "success",
-  "data": [
+  "data": { "stomping_grounds":
+    [
     {
       "id": 35,
       "name": "Work",
