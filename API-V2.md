@@ -4,6 +4,7 @@
 1. [[Feedback|API-V2#feedback]]
 1. [[Places|API-v2#places]]
 1. [[Stomping Grounds|API-V2#stomping-grounds]]
+1. [[Trips|API-V2#trips]]
 
 # General API Notes
 
@@ -495,8 +496,7 @@ Example request params for creating a new stomping ground:
 
 **404** Unable to find a stomping ground with that ID.
 
-
-
+# Trips
 
 
 
