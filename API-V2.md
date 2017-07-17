@@ -236,7 +236,10 @@ Example Response:
 }
 ```
 
+
+
 # Stomping Grounds
+
 
 ## 1. Get Index of Stomping Grounds
 
@@ -317,6 +320,7 @@ Example Response:
     }
 }
 ```
+
 
 ## 2. Delete a Stomping Ground
 
@@ -496,7 +500,79 @@ Example request params for creating a new stomping ground:
 
 **404** Unable to find a stomping ground with that ID.
 
+
+
 # Trips
+
+## 1. Plan Trip
+
+### Description
+Plans a trip based on parameters and options, building itineraries for each trip type and available service, returning a JSON hash of the trip and its itineraries.
+
+### Url
+
+    POST api/v2/trips
+    POST api/v2/trips/plan
+
+### Request
+
+May include X-User-Email and X-User-Token headers to associate feedback with the logged-in user.
+
+Request body should include the following parameters, wrapped in a "trip" object:
+
+* origin_attributes _google place hash_ At minimum, should include lat and lng floats
+* destination_attributes _google place hash_ At minimum, should include lat and lng floats
+* trip_time  _iso8601 time_
+* arrive_by _bool_
+* purpose _str_
+
+In addition, options may be passed outside of the trip object:
+
+*trip_types _array of strs_ Options include "transit", "paratransit", "taxi", "walk", "car", "bicycle", "uber". Defaults to all.
+
+
+### Response
+
+Response conforms to JSend specification. Data object will contain a "trips" object, with nested itineraries array.
+
+
+
+## 2. Plan Multiday Trip
+
+### Description
+Similar to plan, but an array of trip_times is passed, and an array of trips is returned.
+
+### Url
+    ACTION api/v2/example_url
+
+### Request
+Same format as request for basic Plan call, except that trip_time is not passed within the trip object. Instead, outside of the trip object:
+
+* trip_times _array of iso8601 times_
+
+
+### Response
+
+Data object in response will contain a "trips" array, with one trip for each passed trip_time. Each element in the trips array will be a trip object of the same format of that returned in the basic Plan call.
+
+
+
+
+============================
+
+# Example Section
+
+## 1. Example API Call
+
+### Description
+
+### Url
+    ACTION api/v2/example_url
+
+### Request
+
+### Response
+
 
 
 
