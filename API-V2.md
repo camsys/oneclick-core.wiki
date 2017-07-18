@@ -530,6 +530,25 @@ In addition, options may be passed outside of the trip object:
 
 *trip_types _array of strs_ Options include "transit", "paratransit", "taxi", "walk", "car", "bicycle", "uber". Defaults to all.
 
+EXAMPLE:
+```
+{
+	"trip": {
+		"origin_attributes":{
+			"lat":42.369075,
+			"lng":-71.112259
+		},
+		"destination_attributes":{
+			"lat":42.358058,
+			"lng":-71.057109
+		},
+		"arrive_by": true,
+		"trip_time": "2017-08-21T14:12:00.843-04:00",
+		"purpose": "metallica_concert"
+	},
+	"trip_types": null
+}
+```
 
 ### Response
 
