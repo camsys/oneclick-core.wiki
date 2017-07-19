@@ -520,8 +520,8 @@ May include X-User-Email and X-User-Token headers to associate feedback with the
 
 Request body should include the following parameters, wrapped in a "trip" object:
 
-* origin_attributes _google place hash_ At minimum, should include lat and lng floats
-* destination_attributes _google place hash_ At minimum, should include lat and lng floats
+* origin_attributes _place hash_ At minimum, should include lat and lng floats or a google place hash
+* destination_attributes _place hash_ At minimum, should include lat and lng floats or a google place hash
 * trip_time  _iso8601 time_
 * arrive_by _bool_
 * purpose _str_
@@ -529,6 +529,17 @@ Request body should include the following parameters, wrapped in a "trip" object
 In addition, options may be passed outside of the trip object:
 
 *trip_types _array of strs_ Options include "transit", "paratransit", "taxi", "walk", "car", "bicycle", "uber". Defaults to all.
+
+Place Hashes may include the following keys:
+* lat _float_
+* lng _float_
+* name _str_
+* street_number _str_
+* route _str_
+* city _str_
+* state _str_
+* zip _str_
+* google_place_attributes _google place hash_
 
 EXAMPLE:
 ```
