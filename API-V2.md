@@ -557,7 +557,7 @@ EXAMPLE:
 		"trip_time": "2017-08-21T14:12:00.843-04:00",
 		"purpose": "metallica_concert"
 	},
-	"trip_types": null
+	"trip_types": ["paratransit", "taxi", "transit"]
 }
 ```
 
