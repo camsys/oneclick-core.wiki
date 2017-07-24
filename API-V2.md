@@ -608,8 +608,8 @@ Successful response will receive a 200 code and a user profile object that conta
 * first_name _str_
 * last_name _str_
 * email _str_
-* accommodations _array_ Array of required accommodations.  Each element in the array will contain the name, note, and code for the accommodation.
-* eligibilities _array_ Array of answered eligibility questions.  Each element in the array will contain the name, note, code and answer to the eligibility question.
+* accommodations _array_ Array of required accommodations.  Each element in the array will contain the name, note, question, and code for the accommodation.
+* eligibilities _array_ Array of answered eligibility questions.  Each element in the array will contain the name, note, question, code and answer to the eligibility question.
 * preferred_locale _str_ Two-letter abbreviation for a user's preferred language.
 * preferred_trip_types _str_ List of trip types the user prefers e.g., 'transit', 'bicycle', etc.
 
@@ -626,13 +626,15 @@ Example Response:
               {
                 "name": "Disabled",
                 "code": "disabled",
-                "note": "Do you have a permanent or temporary disability?",
+                "note": "I have a disability?",
+                "question: "Do you have a disability?",
                 "value": true
               },
               {
                 "name": "Veteran",
                 "code": "veteran",
-                "note": "Are you a military veteran?",
+                "note": "I am a veteran.",
+                "question": "Are you a military veteran?",
                 "value": false
               }
             ],
@@ -640,7 +642,8 @@ Example Response:
               {
                 "name": "Folding wheelchair accessible.",
                 "code": "folding_wheelchair_accessible",
-                "note": "Do you need a vehicle that has space for a folding wheelchair?"
+                "note": "I need a vehicle that has space for a folding wheelchair."
+                "question": "Do you need a vehicle that has space for a folding wheelchair?"
               }
             ],
             "preferred_locale": "en",
