@@ -5,6 +5,7 @@
 1. [[Places|API-v2#places]]
 1. [[Stomping Grounds|API-V2#stomping-grounds]]
 1. [[Trips|API-V2#trips]]
+1. [[Users|API-V2#users]]
 
 # General API Notes
 
@@ -585,7 +586,53 @@ Same format as request for basic Plan call, except that trip_time is not passed 
 
 Data object in response will contain a "trips" array, with one trip for each passed trip_time. Each element in the trips array will be a trip object of the same format of that returned in the basic Plan call.
 
+# Users
 
+## 1. View Profile
+
+### Description
+
+API call for a traveler to view his or her profile.
+
+### Url
+    GET api/v2/user
+
+### Request
+
+MUST include X-User-Email and X-User-Token header.
+
+### Response
+
+Successful response will receive a 200 code and a user profile object that contains the following:
+
+Place Hashes may include the following keys:
+* first_name _str_
+* last_name _str_
+* email _str_
+* accommodations _array_
+* eligibilities _array_
+* preferred_locale _str_ Two-letter abbreviation for a user's preferred language.
+* preferred_trip_types _str_ List of trip types the user prefers e.g., 'transit', 'bicycle', etc.
+
+Example Response:
+```
+{
+    "status": "success",
+    "data": {
+        "user": {
+            "first_name": "George",
+            "last_name": "Burdell",
+            "email": "GPBurdell@oneclick.com",
+            "accommodations": [],
+            "eligibilities": [],
+            "preferred_locale": "en",
+            "preferred_trip_types": [
+                "transit", "bicycle"
+            ]
+        }
+    }
+}
+```
 
 
 ============================
