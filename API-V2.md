@@ -605,7 +605,6 @@ MUST include X-User-Email and X-User-Token header.
 
 Successful response will receive a 200 code and a user profile object that contains the following:
 
-Place Hashes may include the following keys:
 * first_name _str_
 * last_name _str_
 * email _str_
