@@ -608,8 +608,8 @@ Successful response will receive a 200 code and a user profile object that conta
 * first_name _str_
 * last_name _str_
 * email _str_
-* accommodations _array_
-* eligibilities _array_
+* accommodations _array_ Array of required accommodations.  Each element in the array will contain the name, note, and code for the accommodation.
+* eligibilities _array_ Array of answered eligibility questions.  Each element in the array will contain the name, note, code and answer to the eligibility question.
 * preferred_locale _str_ Two-letter abbreviation for a user's preferred language.
 * preferred_trip_types _str_ List of trip types the user prefers e.g., 'transit', 'bicycle', etc.
 
@@ -622,8 +622,27 @@ Example Response:
             "first_name": "George",
             "last_name": "Burdell",
             "email": "GPBurdell@oneclick.com",
-            "accommodations": [],
-            "eligibilities": [],
+            "eligibilities": [
+              {
+                "name": "Disabled",
+                "code": "disabled",
+                "note": "Do you have a permanent or temporary disability?",
+                "value": true
+              },
+              {
+                "name": "Veteran",
+                "code": "veteran",
+                "note": "Are you a military veteran?",
+                "value": false
+              }
+            ],
+            "accommodations": [
+              {
+                "name": "Folding wheelchair accessible.",
+                "code": "folding_wheelchair_accessible",
+                "note": "Do you need a vehicle that has space for a folding wheelchair?"
+              }
+            ],
             "preferred_locale": "en",
             "preferred_trip_types": [
                 "transit", "bicycle"
