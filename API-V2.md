@@ -698,7 +698,7 @@ Example Request:
 
 ### Response
 
-Successful response will receive a 200 code and a user profile object that contains the the full user profile.
+Successful response will receive a 200 code and a user profile object that contains the full user profile.
 
 ============================
 
