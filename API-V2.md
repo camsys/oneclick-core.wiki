@@ -670,7 +670,7 @@ MUST include X-User-Email and X-User-Token header.
 
 The request should include a JSON hash with the following parameters.
 
-* attribues _hash_ with the following _string_ attributes email, first_name, last_name, preferred_locale
+* attributes _hash_ with the following _string_ attributes email, first_name, last_name, preferred_locale
 * eligibilities _hash_ with the following format `{eligibility_code: true/false, another_eligibility_code: true/false}`
 * accommodations _hash_ with the following format `{accommodation_code: true/false, another_accommodation_code: true/false}`
 * preferred_trip_types _array_ of trip type _strings_, e.g., ["transit", "bicycle", "park-n-ride"] etc. 
