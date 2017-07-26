@@ -77,7 +77,7 @@ If successful, will return a success message and a session hash with authenticat
 ```
 
 
-## 1. Sign In
+## 2. Sign In
 
 ### Description
 Sign in an existing user, receiving auth token in response.
@@ -114,6 +114,30 @@ If successful, will return a success message and a session hash with authenticat
             "email": "test_user_10@camsys.com",
             "authentication_token": "AuEBdhuvC4VxPDFDnSp2"
         }
+    }
+}
+```
+
+
+## 3. Sign Out
+
+### Description
+Sign out a user, reseting their auth token.
+
+### Url
+    DELETE api/v2/sign_out
+
+### Request
+Request must include X-User-Email and X-User-Token headers to identify user. No request body is needed.
+
+### Response
+If successful, will return a success message. For example:
+
+```
+{
+    "status": "success",
+    "data": {
+        "message": "User test_user_09@camsys.com successfully signed out."
     }
 }
 ```
