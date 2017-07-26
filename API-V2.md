@@ -40,9 +40,9 @@ Create a new user and sign them in.
 ### Request
 Request may contain the following parameters, wrapped in a user object:
 
-* email _str_ User email. Must be a valid email address, and must be unique. [*REQUIRED*]
-* password _str_ Must be at least 6 characters. [*REQUIRED*]
-* password_confirmation _str_ Must match password. [*REQUIRED*]
+* email _str_ User email. Must be a valid email address, and must be unique. [REQUIRED]
+* password _str_ Must be at least 6 characters. [REQUIRED]
+* password_confirmation _str_ Must match password. [REQUIRED]
 * first_name _str_ [OPTIONAL]
 * last_name _str_ [OPTIONAL]
 
@@ -61,7 +61,20 @@ Example:
 ```
 
 ### Response
+If successful, will return a success message and a session hash with authentication token. For example:
 
+```
+{
+    "status": "success",
+    "data": {
+        "message": "User Signed Up Successfully",
+        "session": {
+            "email": "test_user_10@camsys.com",
+            "authentication_token": "AuEBdhuvC4VxPDFDnSp2"
+        }
+    }
+}
+```
 
 
 # Agencies
