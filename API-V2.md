@@ -23,6 +23,47 @@ Example:
 
 If these headers are not provided, then it is assumed that a guest users is making the request.
 
+
+
+# Authentication
+
+
+## 1. Sign Up
+
+### Description
+Create a new user and sign them in.
+
+### Url
+    POST api/v2/sign_up
+    POST api/v2/users
+
+### Request
+Request may contain the following parameters, wrapped in a user object:
+
+* email _str_ User email. Must be a valid email address, and must be unique. [*REQUIRED*]
+* password _str_ Must be at least 6 characters. [*REQUIRED*]
+* password_confirmation _str_ Must match password. [*REQUIRED*]
+* first_name _str_ [OPTIONAL]
+* last_name _str_ [OPTIONAL]
+
+Example:
+
+```
+{
+	"user": { 
+		"email": "test_user_09@camsys.com", 
+		"password": "testpw",
+		"password_confirmation": "testpw",
+		"first_name": "Testy", 
+		"last_name": "McTesterton"
+	} 
+}
+```
+
+### Response
+
+
+
 # Agencies
 
 ## 1. Get Agencies
@@ -586,7 +627,10 @@ Same format as request for basic Plan call, except that trip_time is not passed 
 
 Data object in response will contain a "trips" array, with one trip for each passed trip_time. Each element in the trips array will be a trip object of the same format of that returned in the basic Plan call.
 
+
+
 # Users
+
 
 ## 1. View Profile
 
