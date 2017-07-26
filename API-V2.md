@@ -77,6 +77,49 @@ If successful, will return a success message and a session hash with authenticat
 ```
 
 
+## 1. Sign In
+
+### Description
+Sign in an existing user, receiving auth token in response.
+
+### Url
+    POST api/v2/sign_in
+
+### Request
+Request must contain the following parameters, wrapped in a user object:
+
+* email _str_ [REQUIRED]
+* password _str_ [REQUIRED]
+
+Example:
+
+```
+{
+	"user": { 
+		"email": "test_user_09@camsys.com", 
+		"password": "testpw"
+	} 
+}
+```
+
+### Response
+If successful, will return a success message and a session hash with authentication token. For example:
+
+```
+{
+    "status": "success",
+    "data": {
+        "message": "User Signed Up Successfully",
+        "session": {
+            "email": "test_user_10@camsys.com",
+            "authentication_token": "AuEBdhuvC4VxPDFDnSp2"
+        }
+    }
+}
+```
+
+
+
 # Agencies
 
 ## 1. Get Agencies
