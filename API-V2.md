@@ -794,20 +794,22 @@ MUST include X-User-Email and X-User-Token header.
 
 The request should include a JSON hash with the following parameters.
 
-* attributes _hash_ with the following _string_ attributes email, first_name, last_name, preferred_locale
+* attributes _hash_ with the following _string_ attributes email, first_name, last_name, preferred_locale, password, and password_confirmation
 * eligibilities _hash_ with the following format `{eligibility_code: true/false, another_eligibility_code: true/false}`
 * accommodations _hash_ with the following format `{accommodation_code: true/false, another_accommodation_code: true/false}`
-* preferred_trip_types _array_ of trip type _strings_, e.g., ["transit", "bicycle", "park-n-ride"] etc. 
+* preferred_trip_types _array_ of trip type _strings_, e.g., ["transit", "bicycle", "park-n-ride"] etc. \
 
 Example Request:
 
 ```
 {
   "attributes": {
-  	"email": "gpburdell@gmail.com", 
+    "email": "gpburdell@gmail.com", 
     "first_name": "George", 
     "last_name": "Burdell",
-    "preferred_locale": "es"
+    "preferred_locale": "es",
+    "password": "welcome1",
+    "password_confirmation": "welcome1"
   },
   "eligibilities": {
   	"veteran": true,
