@@ -583,4 +583,30 @@ Supported Attributes
 
 * will return status code 200 if user info was updated successfully
 
+### 5. Update Traveler Password
+
+#### Description
+
+Update the password of the currently logged in user.
+
+#### URL
+
+    POST api/v1/users/password
+
+#### Request
+
+**Include the following Parameters in the request**	
+
+* password _string_ 
+* password_confirmation _string_ 
+
+**Example**
+
+    {"password":"welcome2","password_confirmation":"welcome2"}
+
+
+#### Results
+
+* will return status code 200 if user info was updated successfully or a 400/406 if the update did not succeed.
+
 ## IV Translations
