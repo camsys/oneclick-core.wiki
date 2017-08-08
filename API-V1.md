@@ -533,7 +533,7 @@ Get Traveler profile of the currently logged in user.
       ]
     }
 
-### 4. Update Traveler Profile
+### 5. Update Traveler Profile
 
 #### Description
 
@@ -583,7 +583,7 @@ Supported Attributes
 
 * will return status code 200 if user info was updated successfully
 
-### 5. Update Traveler Password
+### 6. Update Traveler Password
 
 #### Description
 
