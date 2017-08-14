@@ -233,11 +233,11 @@ Book (and select) one or more itineraries
 * purpose _int_ (optional: RidePilot only) What is the purpose code for this trip?
 * return_time _iso8601 Time_ (optional) For 1-way trips, providing a return_time will automatically create a round trip and book both parts of the trip.
 
-~~* assistant _boolean_ (optional: Ecolane only) Are you traveling with a certified assistant?
-* children _int_ (optional: Ecolane only) How many children are traveling with you?
-* companions _int_ (optional: Ecolane Only) How many companions are traveling with you?
-* other_passengers _int_ (optional: Ecolane Only) How many other passengers are traveling with you?
-* comments _string_ (optional: Ecolane Only) Leave comments for the driver.~~
+~~* assistant _boolean_ (optional: Ecolane only) Are you traveling with a certified assistant?~~
+~~* children _int_ (optional: Ecolane only) How many children are traveling with you?~~
+~~* companions _int_ (optional: Ecolane Only) How many companions are traveling with you?~~
+~~* other_passengers _int_ (optional: Ecolane Only) How many other passengers are traveling with you?~~
+~~* comments _string_ (optional: Ecolane Only) Leave comments for the driver.~~
 
 **Example with RidePilot Parameters**
 
@@ -253,7 +253,7 @@ Book (and select) one or more itineraries
      ] 
     }
 
-~~**Example with Ecolane Parameters**
+~~**Example with Ecolane Parameters**~~
 
     {
       "booking_request": [
@@ -271,7 +271,7 @@ Book (and select) one or more itineraries
           "note": "I'm in door #3.",
         }   
       ]
-    }~~
+    }
 
 ### Results
 
@@ -317,7 +317,7 @@ Book (and select) one or more itineraries
     }
 
 
-### 3. Cancel/Unselect Itineraries
+### 4. Cancel/Unselect Itineraries
 
 #### Description
 
@@ -354,7 +354,7 @@ Cancel 1 or more booked/selected itineraries
 * itinerary_id _int_
 * success _boolean_
 
-### 4. Get Past Trips
+### 5. Get Past Trips
 
 #### Description
 
@@ -408,7 +408,7 @@ Each itinerary hash will contain the following information
 * walk_distance _null_ (DEPRECATED)
 * walk_time _float_ (total walk time in seconds)
 
-### 4. Get Future Trips
+### 6. Get Future Trips
 
 #### Description
 
