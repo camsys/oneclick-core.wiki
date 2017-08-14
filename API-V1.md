@@ -212,6 +212,111 @@ Save itineraries to My Trips
 
 Error Message
 
+
+## 3. Book Itineraries
+
+### Description
+
+Book (and select) one or more itineraries
+
+### URL
+
+    POST /api/v1/itineraries/book
+
+### Request
+
+**Include the following Parameters in the request**	
+
+* itinerary_id _int_
+* guests _int_ (optional: RidePilot only) How many guests are traveling with you?
+* attendants _int_ (optional: RidePilot only) How many attendants are traveling with you?
+* purpose _int_ (optional: RidePilot only) What is the purpose code for this trip?
+* return_time _iso8601 Time_ (optional) For 1-way trips, providing a return_time will automatically create a round trip and book both parts of the trip.
+
+~~* assistant _boolean_ (optional: Ecolane only) Are you traveling with a certified assistant?
+* children _int_ (optional: Ecolane only) How many children are traveling with you?
+* companions _int_ (optional: Ecolane Only) How many companions are traveling with you?
+* other_passengers _int_ (optional: Ecolane Only) How many other passengers are traveling with you?
+* comments _string_ (optional: Ecolane Only) Leave comments for the driver.~~
+
+**Example with RidePilot Parameters**
+
+    {
+      "booking_request": [
+        {
+          "itinerary_id": "44413",
+          "guests": 1,
+          "purpose": 1,
+          "attendants": 0,
+          "return_time": "2017-01-25T18:07:12+00:00"
+        }
+     ] 
+    }
+
+~~**Example with Ecolane Parameters**
+
+    {
+      "booking_request": [
+        {
+          "itinerary_id": "3",
+          "assistant": true,
+          "children": 1,
+          "companions": 1,
+          "note": "Honk twice.",
+        },
+        {
+          "itinerary_id": "4",
+          "assistant": true,
+          "other_passengers": 3,
+          "note": "I'm in door #3.",
+        }   
+      ]
+    }~~
+
+### Results
+
+* booking_results _array_ array of itinerary booking results
+
+(each element in the booking_results array contains the following:)
+
+* trip_id _int_ 
+* itinerary_id _int_
+* booked _boolean_ True: Trip booked, False: Trip failed to book
+* confirmation_id _text_ Give this number to the traveler, this is their trip confirmation number.
+* wait_start _ISO8601 datetime_ Start of estimated pickup window.
+* wait_end _ISO8601 datetime_ End of estimated pickup window.
+* arrival _ISO8601 datetime_ Estimated arrival time.
+* message _string_ Used when the trip fails to book
+* negotiated_duration _float_ Estimated total trip duration in minutes.
+
+**Example**
+
+    {
+      "booking_results": [
+        {
+          "trip_id": "2",
+          "itinerary_id": "1",
+          "booked": true,
+          "confirmation": "12345",
+          "wait_start": "ISO8601 Time",
+          "wait_end": "ISO8601 TIME",
+          "arrival": "ISO8601 Time",
+          "message": "Optional Message"
+        },
+        {
+          "trip_id": "2",
+          "itinerary_id": "2",
+          "booked": true,
+          "confirmation": “12346”, 
+          "wait_start": "ISO8601 Time",
+          "wait_end": "ISO8601 TIME",
+          "arrival": "ISO8601 Time",
+          "message": "Optional Message"
+        }
+      ]
+    }
+
+
 ### 3. Cancel/Unselect Itineraries
 
 #### Description
