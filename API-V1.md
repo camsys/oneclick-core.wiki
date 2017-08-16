@@ -408,7 +408,7 @@ Each itinerary hash will contain the following information
 * walk_distance _null_ (DEPRECATED)
 * walk_time _float_ (total walk time in seconds)
 
-### 6. Get Future Trips
+### 6. Get Future Trip
 
 #### Description
 
@@ -427,6 +427,33 @@ Include authentication headers with request. Include the following query paramet
 
 See past trips results, above.
 
+### 7. Email Trip
+
+#### Description
+
+Email an itinerary.
+
+#### URL
+
+    POST api/v1/trips/email
+
+#### Request
+
+* email _string_ The email address where you want to send the trip.
+* trip_id _int_ The ID of the trip. Note: The trip must have a selected itinerary.
+
+Example Request
+
+```
+{
+  "email_address": "admin@test.com",
+  "trip_id": 222
+}
+```
+
+#### Results
+
+`200` on Success
 
 ## III Users
 
