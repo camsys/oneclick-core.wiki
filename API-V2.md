@@ -719,7 +719,7 @@ Data object in response will contain a "trips" array, with one trip for each pas
 API call for a traveler to view his or her profile.
 
 ### Url
-    GET api/v2/user
+    GET api/v2/users
 
 ### Request
 
@@ -786,7 +786,7 @@ Example Response:
 API call for a traveler to update his or her profile.
 
 ### Url
-    PUT api/v2/user
+    PUT api/v2/users
 
 ### Request
 
