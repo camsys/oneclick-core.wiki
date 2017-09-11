@@ -864,6 +864,40 @@ For logged in users, the `X-User-Email`, and `X-User-Token` headers should be pa
     }
 }
 ```
+## 2. Acknowledge Alert
+
+### Description
+
+A user can acknowledge an alert, and it will stop being returned by the Get Alerts call.
+
+### Url
+    
+PUT api/v2/alerts/<id>
+
+### Request
+
+For logged in users, the `X-User-Email`, and `X-User-Token` headers should be passed.
+
+The request should be formatted as follows.
+
+```
+{
+  "user_alert": {
+    "acknowledged": false
+  }
+}
+```
+
+### Response
+
+```
+{
+    "status": "success",
+    "data": {
+        "message": "Updated"
+    }
+}
+```
 
 
 ============================
