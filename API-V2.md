@@ -876,7 +876,7 @@ PUT api/v2/alerts/<id>
 
 ### Request
 
-For logged in users, the `X-User-Email`, and `X-User-Token` headers should be passed.
+The `X-User-Email`, and `X-User-Token` headers are required to acknowledge an alert.
 
 The request should be formatted as follows.
 
