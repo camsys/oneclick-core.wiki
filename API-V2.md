@@ -6,6 +6,7 @@
 1. [[Stomping Grounds|API-V2#stomping-grounds]]
 1. [[Trips|API-V2#trips]]
 1. [[Users|API-V2#users]]
+1. [[Alerts|API-V2#alerts]]
 
 # General API Notes
 
@@ -826,6 +827,45 @@ Example Request:
 
 Successful response will receive a 200 code and a user profile object that contains the full user profile.
 
+# Alerts
+
+## 1. Get Alerts
+
+### Description
+
+Get alerts for a logged in user.  If a user is not logged in, get general alerts.
+
+### Url
+    
+GET api/v2/alerts
+
+### Request
+
+For logged in users, the `X-User-Email`, and `X-User-Token` headers should be passed.
+
+### Response
+
+```
+{
+    "status": "success",
+    "data": {
+        "user_alerts": [
+            {
+                "id": 15,
+                "subject": "Open Early Friday",
+                "message": "This Friday, we will be open at 6AM instead of 8AM."
+            },
+            {
+                "id": 12,
+                "subject": "Closed Monday",
+                "message": "This monday we will be closed."
+            }
+        ]
+    }
+}
+```
+
+
 ============================
 
 # Example Section
@@ -835,7 +875,8 @@ Successful response will receive a 200 code and a user profile object that conta
 ### Description
 
 ### Url
-    ACTION api/v2/example_url
+    
+ACTION api/v2/example_url
 
 ### Request
 
