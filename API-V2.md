@@ -736,7 +736,7 @@ Successful response will receive a 200 code and a user profile object that conta
 * accommodations _array_ Array of required accommodations.  Each element in the array will contain the name, note, question, and code for the accommodation.
 * eligibilities _array_ Array of answered eligibility questions.  Each element in the array will contain the name, note, question, code and answer to the eligibility question.
 * preferred_locale _str_ Two-letter abbreviation for a user's preferred language.
-* preferred_trip_types _str_ List of trip types the user prefers e.g., 'transit', 'bicycle', etc.
+* trip_types _str_ List of trip type hashes that the user prefers e.g., [{code: 'transit', name: 'Transit', value: true}, {code: 'bicycle', name: 'Bicycle', value: false}, . . .
 
 Example Response:
 ```
@@ -772,8 +772,17 @@ Example Response:
               }
             ],
             "preferred_locale": "en",
-            "preferred_trip_types": [
-                "transit", "bicycle"
+            "trip_types": [
+              { 
+                code: "transit",
+                name: "Transit",
+                value: true
+              },
+              { 
+                code: "bicycle",
+                name: "Bicycle",
+                value: false
+              }
             ]
         }
     }
@@ -798,7 +807,7 @@ The request should include a JSON hash with the following parameters.
 * attributes _hash_ with the following _string_ attributes email, first_name, last_name, preferred_locale, password, and password_confirmation
 * eligibilities _hash_ with the following format `{eligibility_code: true/false, another_eligibility_code: true/false}`
 * accommodations _hash_ with the following format `{accommodation_code: true/false, another_accommodation_code: true/false}`
-* preferred_trip_types _array_ of trip type _strings_, e.g., ["transit", "bicycle", "park-n-ride"] etc. \
+* trip_types _hash_ with the following format {mode_code: true/false, another_mode_code: true/false}`
 
 Example Request:
 
@@ -819,7 +828,10 @@ Example Request:
   "accommodations": {
   	"folding_wheelchair_accessible": true
   },
-  "preferred_trip_types":["transit", "bicycle"]
+  "trip_types":  {
+        "transit": true,
+        "bicycle": true
+  }
 }
 ```
 
