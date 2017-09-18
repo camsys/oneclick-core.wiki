@@ -75,3 +75,19 @@ Login with
 email: admin@oneclick.com
 pword: welcome1
 ```
+
+# Developer Notes
+
+## PostGIS database reset issue
+
+You may run into the following error when running migrations, especially during ```rake db:reset```:
+
+```
+PG::UndefinedObject: ERROR:  type "geometry" does not exist
+```
+
+To fix this, follow the steps outlined here (https://stackoverflow.com/questions/7001447/postgis-error-type-geography-does-not-exist):
+1. Open the psql console. On heroku, you can do this by running ```heroku pg:psql -a app-name```
+2. Make sure you're connected to the right database, and run ```CREATE EXTENSION Postgis;```
+3. Quit psql with \q.
+4. Re-run migrations; they should work now.
