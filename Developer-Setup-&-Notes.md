@@ -103,7 +103,7 @@ To set up the OneclickReferNET engine:
 
 Locally:
 1. Create a copy of `config/oneclick_modules.rb.sample` in the config directory and rename it `oneclick_modules.rb`.
-2. Ensure that the ONECLICK_MODULES array includes the string "ONECLICK_REFERNET", and that below this array is the block that sets the ENV variable based on the ONECLICK_MODULES array.
+2. Add or un-comment the line: `ENV["ONECLICK_REFERNET"] = "true"`
 3. run `bundle install` and `rake db:migrate`
 4. run `rake oneclick_refernet:load_database` to import the ReferNET database. This will take a while.
 
