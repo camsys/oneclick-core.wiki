@@ -99,7 +99,7 @@ Modules are included by adding the module name as an environment variable, set t
 
 ### ONECLICK REFERNET
 
-To set up the OneclickRefernet engine:
+To set up the OneclickReferNET engine:
 
 Locally:
 1. Create a copy of `config/oneclick_modules.rb.sample` in the config directory and rename it `oneclick_modules.rb`.
