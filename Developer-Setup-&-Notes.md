@@ -91,3 +91,23 @@ To fix this, follow the steps outlined here (https://stackoverflow.com/questions
 2. Make sure you're connected to the right database, and run ```CREATE EXTENSION Postgis;```
 3. Quit psql with \q.
 4. Re-run migrations; they should work now.
+
+## OneClick Module Engines
+
+Modules are included by adding the module name as an environment variable, set to any truthy value (e.g. "true"). Locally, this can be achieved by creating a `config/oneclick_modules.rb` file. This can be copied over from `config/oneclick_modules.rb.sample` as a starting point. On Heroku, these variables can be set directly as heroku config variables.
+
+
+### ONECLICK REFERNET
+
+To set up the OneclickRefernet engine:
+
+Locally:
+1. Create a copy of `config/oneclick_modules.rb.sample` in the config directory and rename it `oneclick_modules.rb`.
+2. Ensure that the ONECLICK_MODULES array includes the string "ONECLICK_REFERNET", and that below this array is the block that sets the ENV variable based on the ONECLICK_MODULES array.
+3. run `bundle install` and `rake db:migrate`
+4. run `rake oneclick_refernet:load_database` to import the ReferNET database. This will take a while.
+
+Heroku:
+1. In the Settings tab for your app, click "Reveal Config Vars". Create a new variable with KEY = `ONECLICK_REFERNET` and VALUE = `true`.
+2. May need to do `heroku restart -a app-name` or something to get it to reinstall gems.
+
