@@ -110,4 +110,5 @@ Locally:
 Heroku:
 1. In the Settings tab for your app, click "Reveal Config Vars". Create a new variable with KEY = `ONECLICK_REFERNET` and VALUE = `true`.
 2. May need to do `heroku restart -a app-name` or something to get it to reinstall gems.
+3. run `heroku run rake db:migrate -a app-name`
 
