@@ -97,7 +97,7 @@ To fix this, follow the steps outlined here (https://stackoverflow.com/questions
 Modules are included by adding the module name as an environment variable, set to any truthy value (e.g. "true"). Locally, this can be achieved by creating a `config/oneclick_modules.rb` file. This can be copied over from `config/oneclick_modules.rb.sample` as a starting point. On Heroku, these variables can be set directly as heroku config variables.
 
 
-### ONECLICK REFERNET
+### [[ONECLICK REFERNET | https://github.com/camsys/oneclick_refernet/wiki]]
 
 To set up the OneclickReferNET engine:
 
