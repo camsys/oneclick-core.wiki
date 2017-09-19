@@ -112,3 +112,4 @@ Heroku:
 2. May need to do `heroku restart -a app-name` or something to get it to reinstall gems.
 3. run `heroku run rake db:migrate -a app-name`
 4. run `rake oneclick_refernet:load_database` to import the ReferNET database. This will take a while.
+5. If desired setting up a scheduled daily task to run `rake oneclick_refernet:load_database_on_sunday` will only run the `load_database` task if the day of the week is Sunday.
