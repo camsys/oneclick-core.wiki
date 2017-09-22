@@ -848,9 +848,9 @@ Successful response will receive a 200 code and a user profile object that conta
 Get alerts for a logged in user.  If a user is not logged in, get general alerts.
 
 ### Url
-    
+ ```   
 GET api/v2/alerts
-
+```
 ### Request
 
 For logged in users, the `X-User-Email`, and `X-User-Token` headers should be passed.
@@ -883,9 +883,9 @@ For logged in users, the `X-User-Email`, and `X-User-Token` headers should be pa
 A user can acknowledge an alert, and it will stop being returned by the Get Alerts call.
 
 ### Url
-    
+```    
 PUT api/v2/alerts/<id>
-
+```
 ### Request
 
 The `X-User-Email`, and `X-User-Token` headers are required to acknowledge an alert.
