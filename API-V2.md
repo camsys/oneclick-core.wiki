@@ -895,7 +895,7 @@ The request should be formatted as follows.
 ```
 {
   "user_alert": {
-    "acknowledged": false
+    "acknowledged": true
   }
 }
 ```
