@@ -14,9 +14,9 @@ An *agency* in OCC is a general-purpose placeholder for an organization. It can 
 
 Two types of agencies are currently supported in OCC: *partner agencies* and *transportation agencies*. 
 
-Partner agencies are non-transportation-related agencies that might partner with an OCC client. Partner staff can view all user feedback and reports in the system, regardless of which agency they're associated with.
+**Partner agencies** are non-transportation-related agencies that might partner with an OCC client. Partner staff can view all user feedback and reports in the system, regardless of which agency they're associated with.
 
-Transportation agencies are umbrella agencies encompassing multiple transportation services. Staff for a transportation agency can edit all services associated with that agency, but can only view feedback related to those services, and cannot view any reports.
+**Transportation agencies** are umbrella agencies encompassing multiple transportation services. Staff for a transportation agency can edit all services associated with that agency, but can only view feedback related to those services, and cannot view any reports.
 
 
 ### Trip
