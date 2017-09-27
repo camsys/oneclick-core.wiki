@@ -7,6 +7,7 @@
 1. [[Trips|API-V2#trips]]
 1. [[Users|API-V2#users]]
 1. [[Alerts|API-V2#alerts]]
+1. [[Services|API-V2#services]]
 
 # General API Notes
 
@@ -915,6 +916,44 @@ The request should be formatted as follows.
     "status": "success",
     "data": {
         "message": "Updated"
+    }
+}
+```
+
+
+# Services
+
+## 1. Index
+
+### Description
+Returns all services, optionally filtered by service type.
+
+### Url
+GET api/v2/services
+
+### Request
+Optional `type` URL param may be passed, with one of the following values: `transit`,`paratransit`,`taxi`, or `uber`.
+
+e.g.
+```
+api/v2/services?type=transit
+```
+
+### Response
+```
+{
+    "status": "success",
+    "data": {
+        "services": [
+            {
+                "id": 2,
+                "name": "Sample Transit Service",
+                "type": "Transit",
+                "url": "http://www.mbta.com",
+                "email": "",
+                "phone": "(555) 555-5555"
+            }
+        ]
     }
 }
 ```
