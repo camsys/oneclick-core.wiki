@@ -652,15 +652,15 @@ Request body should include the following parameters, wrapped in a "trip" object
 
 In addition, options may be passed outside of the trip object:
 
-*trip_types _array of strs_ Options include "transit", "paratransit", "taxi", "walk", "car", "bicycle", "uber". Defaults to all.
-*user_profile _hash_ Updates the traveler's profile before planning the trip. Will accept the following options:
+* trip_types _array of strs_ Options include "transit", "paratransit", "taxi", "walk", "car", "bicycle", "uber". Defaults to all.
+* user_profile _hash_ Updates the traveler's profile before planning the trip. Will accept the following options:
 
 User Profile Hash:
-*attributes _hash_ updates any of the passed attributes by key with the passed value. E.g. ({"first_name": "Madonna"})
-*eligibilities _hash_ pass a set of key-value pairs where the key is the eligibility code and the value is true/false, and it will update those eligibilities for that user
-*accommodations _hash_ same as for eligibilities
-*trip_types _hash_ similar to eligibilities and accommodations, but pass a hash where the keys are trip types for the user's preferred trip types array
-*booking_profile _hash_ update the user's booking profiles with an array of hashes of booking profile attributes
+* attributes _hash_ updates any of the passed attributes by key with the passed value. E.g. ({"first_name": "Madonna"})
+* eligibilities _hash_ pass a set of key-value pairs where the key is the eligibility code and the value is true/false, and it will update those eligibilities for that user
+* accommodations _hash_ same as for eligibilities
+* trip_types _hash_ similar to eligibilities and accommodations, but pass a hash where the keys are trip types for the user's preferred trip types array
+* booking_profile _hash_ update the user's booking profiles with an array of hashes of booking profile attributes
 
 Place Hashes may include the following keys:
 * lat _float_
