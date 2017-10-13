@@ -653,7 +653,8 @@ Request body should include the following parameters, wrapped in a "trip" object
 In addition, options may be passed outside of the trip object:
 
 * trip_types _array of strs_ Options include "transit", "paratransit", "taxi", "walk", "car", "bicycle", "uber". Defaults to all.
-* only_filters, except_filters _array of strs_ Options include "schedule", "geography", "accommodation", "eligibility", and "purpose". If only_filters are provided, services will ONLY be filtered by the ones passed. If except_filters are passed, these will be EXCLUDED from the filters used. By default, all filters are used.
+* only_filters _array of strs_ If only_filters are provided, services will ONLY be filtered by the ones passed. By default, ALL filters are included. Options include "schedule", "geography", "accommodation", "eligibility", and "purpose". 
+* except_filters _array of strs_ Like only_filters, but SKIPS any specified filters. By default, NO filters are skipped.
 * user_profile _hash_ Updates the traveler's profile before planning the trip. Will accept the following options:
 
 User Profile Hash:
@@ -690,7 +691,8 @@ EXAMPLE:
 		"trip_time": "2017-08-21T14:12:00.843-04:00",
 		"purpose": "metallica_concert"
 	},
-	"trip_types": ["paratransit", "taxi", "transit"]
+	"trip_types": ["paratransit", "taxi", "transit"],
+        "except_filters": ["schedule"]
 }
 ```
 
