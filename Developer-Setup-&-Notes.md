@@ -103,13 +103,14 @@ To set up the OneclickReferNET engine:
 
 Locally:
 1. Create a copy of `config/oneclick_modules.rb.sample` in the config directory and rename it `oneclick_modules.rb`.
-2. Add or un-comment the line: `ENV["ONECLICK_REFERNET"] = "true"`
-3. run `bundle install` and `rake db:migrate`
-4. run `rake oneclick_refernet:load_database` to import the ReferNET database. This will take a while.
+1. Add or un-comment the line: `ENV["ONECLICK_REFERNET"] = "true"`
+1. run `bundle install`, `rake oneclick_refernet:install:migrations` and `rake db:migrate`
+1. run `rake oneclick_refernet:load_database` to import the ReferNET database. This will take a while.
 
 Heroku:
 1. In the Settings tab for your app, click "Reveal Config Vars". Create a new variable with KEY = `ONECLICK_REFERNET` and VALUE = `true`.
-2. May need to do `heroku restart -a app-name` or something to get it to reinstall gems.
-3. run `heroku run rake db:migrate -a app-name`
-4. run `rake oneclick_refernet:load_database` to import the ReferNET database. This will take a while.
-5. If desired setting up a scheduled daily task to run `rake oneclick_refernet:load_database_on_sunday` will only run the `load_database` task if the day of the week is Sunday.
+1. May need to do `heroku restart -a app-name` or something to get it to reinstall gems.
+1. run `rake oneclick_refernet:install:migrations`
+1. run `heroku run rake db:migrate -a app-name`
+1. run `rake oneclick_refernet:load_database` to import the ReferNET database. This will take a while.
+1. If desired setting up a scheduled daily task to run `rake oneclick_refernet:load_database_on_sunday` will only run the `load_database` task if the day of the week is Sunday.
