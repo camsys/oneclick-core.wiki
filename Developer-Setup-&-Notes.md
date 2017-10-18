@@ -106,6 +106,7 @@ Locally:
 1. Add or un-comment the line: `ENV["ONECLICK_REFERNET"] = "true"`
 1. run `bundle install`, `rake oneclick_refernet:install:migrations` and `rake db:migrate`
 1. run `rake oneclick_refernet:load_database` to import the ReferNET database. This will take a while.
+1. After the database is loaded run `rake sunspot:reindex` to index the database tables for keyword search.
 
 Heroku:
 1. In the Settings tab for your app, click "Reveal Config Vars". Create a new variable with KEY = `ONECLICK_REFERNET` and VALUE = `true`.
@@ -113,4 +114,5 @@ Heroku:
 1. run `rake oneclick_refernet:install:migrations`
 1. run `heroku run rake db:migrate -a app-name`
 1. run `rake oneclick_refernet:load_database` to import the ReferNET database. This will take a while.
+1. After the database is loaded run `rake sunspot:reindex` to index the database tables for keyword search.
 1. If desired setting up a scheduled daily task to run `rake oneclick_refernet:load_database_on_sunday` will only run the `load_database` task if the day of the week is Sunday.
