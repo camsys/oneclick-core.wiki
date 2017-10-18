@@ -657,7 +657,7 @@ In addition, options may be passed outside of the trip object:
 * except_filters _array of strs_ Like only_filters, but SKIPS any specified filters. By default, NO filters are skipped.
 * user_profile _hash_ Updates the traveler's profile before planning the trip. Will accept the following options:
 
-User Profile Hash:
+User Profile Hash ("user":):
 * attributes _hash_ updates any of the passed attributes by key with the passed value. E.g. ({"first_name": "Madonna"})
 * eligibilities _hash_ pass a set of key-value pairs where the key is the eligibility code and the value is true/false, and it will update those eligibilities for that user
 * accommodations _hash_ same as for eligibilities
