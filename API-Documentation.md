@@ -25,3 +25,5 @@ OneClickCore uses the [[JSend Specification|https://labs.omniti.com/labs/jsend]]
 ## [[API V1]]
 
 ## [[API V2]]
+
+## [ReferNET API](https://github.com/camsys/oneclick_refernet/wiki/API)
