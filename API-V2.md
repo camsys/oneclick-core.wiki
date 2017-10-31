@@ -238,7 +238,7 @@ Pass in a search string and find all landmarks and stomping grounds that match t
 
     GET api/v2/places?name=<string>
 
-_note:_ The search string looks for exact matches. If you want to include non-exact matches include the _%_ as a wildcard.  
+_note:_ The search string looks for matches, including all name strings that contain the passed search term, case-insensitive.
 
 ### Request
 
