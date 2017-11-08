@@ -948,7 +948,7 @@ api/v2/services?type=transit
     "status": "success",
     "data": {
         "services": [
-{
+            {
                 "id": 1,
                 "name": "Test Paratransit Service 1",
                 "type": "Paratransit",
