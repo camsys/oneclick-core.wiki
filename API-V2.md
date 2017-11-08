@@ -948,13 +948,53 @@ api/v2/services?type=transit
     "status": "success",
     "data": {
         "services": [
-            {
-                "id": 2,
-                "name": "Sample Transit Service",
-                "type": "Transit",
-                "url": "http://www.mbta.com",
-                "email": "",
-                "phone": "(555) 555-5555"
+{
+                "id": 1,
+                "name": "Test Paratransit Service 1",
+                "type": "Paratransit",
+                "logo": "http://localhost:3000/uploads/paratransit/logo/1/thumb_leaf.jpeg",
+                "url": "http://url",
+                "email": "email@email.com",
+                "phone": "+18920399823",
+                "formatted_phone": "(892) 039-9823",
+                "description": "English Comment",
+                "rating": 2.3333333333333335,
+                "ratings_count": 3,
+                "schedules": [
+                    {
+                        "day": 1,
+                        "start_time": 21600,
+                        "end_time": 72000
+                    },
+                    {
+                        "day": 2,
+                        "start_time": 21600,
+                        "end_time": 72000
+                    }
+                ],
+                "accommodations": [
+                    {
+                        "code": "wheelchair",
+                        "name": "Wheelchair",
+                        "note": "missing key accommodation_wheelchair_note",
+                        "question": "missing key accommodation_wheelchair_question"
+                    },
+                    {
+                        "code": "folding_wheelchair",
+                        "name": "Folding Wheelchair",
+                        "note": "missing key accommodation_folding_wheelchair_note",
+                        "question": "missing key accommodation_folding_wheelchair_question"
+                    }
+                ],
+                "eligibilities": [],
+                "purposes": [
+                    {
+                        "code": "grocery",
+                        "name": "Grocery",
+                        "note": "missing key purpose_grocery_note",
+                        "question": "missing key purpose_grocery_question"
+                    }
+                ]
             }
         ]
     }
