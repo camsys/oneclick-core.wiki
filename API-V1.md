@@ -737,18 +737,22 @@ Update the password of the currently logged in user.
 
     {"password":"welcome2","password_confirmation":"welcome2"}
 
+#### Results
 
-## 7. Send Reset Password Email
+* will return status code 200 if user info was updated successfully or a 400/406 if the update did not succeed.
 
-### Description
+
+### 7. Send Reset Password Email
+
+#### Description
 
 Send an email to the user with password reset instructions
 
-### URL
+#### URL
 
     localhost:3000/api/v1/users/request_reset
 
-### Request
+#### Request
 
 **Include the following Parameters in the request**	
 
@@ -762,22 +766,22 @@ Send an email to the user with password reset instructions
     }
     
 
-### Results
+#### Results
 
 * will return status code 200 and send an email to the user.
 
 
-## 8. Reset a Password from Reset Token
+### 8. Reset a Password from Reset Token
 
-### Description
+#### Description
 
 Reset a user's password from a password reset token. 
 
-### URL
+#### URL
 
     POST /api/v1/users/reset
 
-### Request
+#### Request
 
 **Include the following Parameters in the request**	
 
@@ -793,7 +797,7 @@ Reset a user's password from a password reset token.
       "reset_password_token":"djejesjaklsdvlk2929"
     }
 
-### Results
+#### Results
 
 The call will return with a status code and a message
 
@@ -804,8 +808,5 @@ The call will return with a status code and a message
 
 
 
-#### Results
-
-* will return status code 200 if user info was updated successfully or a 400/406 if the update did not succeed.
 
 ## IV Translations
