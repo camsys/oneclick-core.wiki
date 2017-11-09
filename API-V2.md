@@ -83,7 +83,7 @@ If successful, will return a success message and a session hash with authenticat
 ## 2. Sign In
 
 ### Description
-Sign in an existing user, receiving auth token in response.
+Sign in an existing user, receiving auth token in response. After 3 failed attempts, account will be locked for 10 minutes.
 
 ### Url
     POST api/v2/sign_in
