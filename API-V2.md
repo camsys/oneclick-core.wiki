@@ -1,5 +1,6 @@
 # API Documentation Table of Contents
 1. [[General API Notes|API-V2#general-api-notes]]
+1. [[Authentication|API-V2#authentication]]
 1. [[Agencies|API-V2#agencies]]
 1. [[Feedback|API-V2#feedback]]
 1. [[Places|API-v2#places]]
