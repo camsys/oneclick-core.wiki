@@ -715,6 +715,7 @@ Supported Attributes
 
 * will return status code 200 if user info was updated successfully
 
+
 ### 6. Update Traveler Password
 
 #### Description
@@ -735,6 +736,72 @@ Update the password of the currently logged in user.
 **Example**
 
     {"password":"welcome2","password_confirmation":"welcome2"}
+
+
+## 7. Send Reset Password Email
+
+### Description
+
+Send an email to the user with password reset instructions
+
+### URL
+
+    localhost:3000/api/v1/users/request_reset
+
+### Request
+
+**Include the following Parameters in the request**	
+
+* email _string_ 
+
+
+**Example**
+
+    {
+        "email":"jsmith@example.com"
+    }
+    
+
+### Results
+
+* will return status code 200 and send an email to the user.
+
+
+## 8. Reset a Password from Reset Token
+
+### Description
+
+Reset a user's password from a password reset token. 
+
+### URL
+
+    POST /api/v1/users/reset
+
+### Request
+
+**Include the following Parameters in the request**	
+
+* password _string_ 
+* password_confirmation _string_ 
+* reset_password_token _string_ This token is provided in URL, in the email sent by 33. Send Reset Password Email
+
+**Example**
+    
+    {
+      "password": "welcome2", 
+      "password_confirmation":"welcome2", 
+      "reset_password_token":"djejesjaklsdvlk2929"
+    }
+
+### Results
+
+The call will return with a status code and a message
+
+* will return status code 200 if the password is reset
+* will return status code 400 if the password or password_confirmation is missing
+* will return status code 403 if reset_password_token is invalid
+* will return status code 406 if the password is unacceptable
+
 
 
 #### Results
