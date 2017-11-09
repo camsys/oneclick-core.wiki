@@ -146,6 +146,32 @@ If successful, will return a success message. For example:
 ```
 
 
+## 4. Reset Password
+
+### Description
+Reset user's password with a randomly generated one, based on user email address. Sends the user an email with the new password.
+
+### Url
+    
+ACTION api/v2/users/reset_password
+
+### Request
+Include a email field inside a user object. For example:
+
+```
+{
+    "user": {
+        "email": "user@email.com"
+    }
+}
+```
+
+### Response
+
+If successful, a 200 response will be returned with a message confirming that a password reset email was sent.
+A 400 response and an error message will be returned if the email does not exist.
+
+
 
 # Agencies
 
