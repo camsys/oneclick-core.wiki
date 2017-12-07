@@ -253,6 +253,45 @@ Request body may include the following parameters, wrapped in a "feedback" objec
 
 Will receive a 200 response on successful creation of feedback, or a failure/error response code otherwise.
 
+
+## 1. Get Feedbacks List
+
+### Description
+Returns a list of the authenticated user's feedbacks, along with info about their acknowledgement status.
+
+### Url
+    
+    GET api/v2/feedbacks
+
+### Request
+Must include X-User-Email and X-User-Token headers to get a user's feedback.
+
+### Response
+
+Sample response:
+```
+{
+    "status": "success",
+    "data": {
+        "feedbacks": [
+            {
+                "id": 6,
+                "rating": 5,
+                "review": "OCC is GREAT!!!",
+                "created_at": "2017-10-11T10:42:56.598-04:00",
+                "acknowledged": true,
+                "email": null,
+                "phone": null,
+                "subject": "General",
+                "acknowledgement_comment": "Thanks for the feedback!",
+                "acknowledged_at": "2017-12-07T14:48:33.103-05:00",
+                "acknowledged_by": "Glorpy McFneepazoid"
+            }
+        ]
+    }
+}
+```
+
 # Places
 
 ## 1. Search for Places
