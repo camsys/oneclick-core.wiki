@@ -26,9 +26,13 @@ Example:
 
 If these headers are not provided, then it is assumed that a guest users is making the request.
 
+### Guest User Authentication
+
+Some calls may be associated with guest users, which do not generally require authentication tokens. To associate a call with a guest user, pass the X-User-Email header with the guest user's email address (should be of the form "guest_XXXXXXXXXXXX@example.com"), but not the X-User-Token header.
 
 
-# Authentication
+
+# User Authentication
 
 
 ## 1. Sign Up
