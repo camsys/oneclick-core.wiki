@@ -254,7 +254,7 @@ Request body may include the following parameters, wrapped in a "feedback" objec
 Will receive a 200 response on successful creation of feedback, or a failure/error response code otherwise.
 
 
-## 1. Get Feedbacks List
+## 2. Get Feedbacks List
 
 ### Description
 Returns a list of the authenticated user's feedbacks, along with info about their acknowledgement status.
