@@ -929,8 +929,10 @@ Successful response will receive a 200 code and a user profile object that conta
 Subscribes or unsubscribes authenticated user from email update lists.
 
 ### Url
-    
+
+```
 POST api/v2/users/subscribe, POST api/v2/users/unsubscribe
+```
 
 ### Request
 
