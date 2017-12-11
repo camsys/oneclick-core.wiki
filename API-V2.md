@@ -937,7 +937,7 @@ POST api/v2/users/unsubscribe
 
 ### Request
 
-MUST include X-User-Email and X-User-Token authentication headers.
+Must include X-User-Email header, but X-User-Token is not required.
 
 ### Response
 
