@@ -921,6 +921,27 @@ Example Request:
 
 Successful response will receive a 200 code and a user profile object that contains the full user profile.
 
+
+## 3. Subscribe/Unsubscribe
+
+### Description
+
+Subscribes or unsubscribes authenticated user from email update lists.
+
+### Url
+    
+POST api/v2/users/subscribe, POST api/v2/users/unsubscribe
+
+### Request
+
+MUST include X-User-Email and X-User-Token authentication headers.
+
+### Response
+
+On success, sends a 200 code and a confirmation message.
+
+
+
 # Alerts
 
 ## 1. Get Alerts
