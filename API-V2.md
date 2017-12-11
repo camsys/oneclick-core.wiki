@@ -931,7 +931,8 @@ Subscribes or unsubscribes authenticated user from email update lists.
 ### Url
 
 ```
-POST api/v2/users/subscribe, POST api/v2/users/unsubscribe
+POST api/v2/users/subscribe
+POST api/v2/users/unsubscribe
 ```
 
 ### Request
