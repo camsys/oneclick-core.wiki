@@ -791,6 +791,24 @@ Same format as request for basic Plan call, except that trip_time is not passed 
 Data object in response will contain a "trips" array, with one trip for each passed trip_time. Each element in the trips array will be a trip object of the same format of that returned in the basic Plan call.
 
 
+## 3. Show Trip
+
+### Description
+Sends back details about an already planned trip based on the trip's ID. Requires user auth headers for non-guest trips.
+
+### Url
+    
+GET api/v2/trips/:id
+
+### Request
+
+Send the trip's database ID as part of the URL string.
+
+### Response
+
+Sends back JSON of the trip, in the same format as returned by the plan call.
+
+
 
 # Users
 
