@@ -43,6 +43,13 @@ Install bundler and install gems.
 gem install bundler
 bundle install
 ```
+If you receive a build error similar to this:
+```
+Installing pg 0.21.0 with native extensions
+Gem::Ext::BuildError: ERROR: Failed to build gem native extension.
+```
+Just install the gem manually like with `sudo gem install pg -v '0.21.0'`
+Do not run the command `sudo bundle install` as it will cause unforeseen errors. If you run that command, you can undo it with `sudo bundle install --system`
 
 ## 5. Create Your Database
 Create your database.
