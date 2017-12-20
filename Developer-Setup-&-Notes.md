@@ -54,6 +54,10 @@ _Do not_ run the command `sudo bundle install` as it will cause unforeseen error
 ## 5. Create Your Database
 Create your database.
 
+Start postgres by typing `brew services start postgresql`
+Ensure that postgres is running by typing `pg_isready`
+You should see the message: "accepting connections"
+
 Note: Ensure postgres is running before executing the following command.
 Optional: Set postgres to turn on at startup
 ```
