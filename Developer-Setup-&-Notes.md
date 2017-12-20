@@ -52,19 +52,19 @@ Install the gem manually in this manner: `sudo gem install pg -v '0.21.0'`
 _Do not_ run the command `sudo bundle install` as it will cause unforeseen errors. If you run that command, you can undo it with `sudo bundle install --system`
 
 ## 5. Create Your Database
-Create your database.
 
-Start postgres by typing `brew services start postgresql`
-Ensure that postgres is running by typing `pg_isready`
-You should see the message: "accepting connections"
-
-Note: Ensure postgres is running before executing the following command.
-Optional: Set postgres to turn on at startup
+Make an alias for starting and stopping postgres:
 ```
 alias start-psql='pg_ctl -D /usr/local/var/postgres -l /usr/local/var/postgres/server.log start'
 alias stop-psql='pg_ctl -D /usr/local/var/postgres stop -s -m fast'
 ```
-This creates your development database, loads the schema, and populates seed data.
+You can now start and stop postgres by typing `start-psql` and `stop-psql` respectively.
+
+(Optional: Set postgres to turn on at startup)
+
+Note: Ensure postgres is running by typing `pg_isready` before moving on. You should see the message: "accepting connections"
+
+This code creates your development database, loads the schema, and populates seed data:
 ```
 rake db:setup
 ```
