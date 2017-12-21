@@ -133,3 +133,8 @@ Heroku:
 1. run `heroku run rake db:migrate -a app-name`
 1. run `rake oneclick_refernet:load_database` to import the ReferNET database. This will take a while.
 1. If desired setting up a scheduled daily task to run `rake oneclick_refernet:load_database_on_sunday` will only run the `load_database` task if the day of the week is Sunday.
+
+
+### [[SIMPLE TRANSLATION ENGINE | https://github.com/camsys/simple_translation_engine/wiki]]
+
+OneClick uses a custom translation engine, which implements localization via a Locale table, a TranslationKey table, and a Translation table. It also allows automatic translations using the Google Translate API. See wiki for description of rake tasks.
