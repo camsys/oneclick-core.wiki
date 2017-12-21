@@ -7,11 +7,12 @@ The following need to be installed.
 + postgis
 + rbenv (ruby package manager)
 + ruby
++ geos (geospatial library that supports the rgeo gem)
 
 Install all of your prequisites using [homebrew](http://brew.sh/)
 
 ```
-brew install git postgres postgis rbenv ruby-build
+brew install git postgres postgis rbenv ruby-build geos
 ```
 
 Add rbenv to bash so that it loads every time you open a terminal
