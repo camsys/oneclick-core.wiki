@@ -8,7 +8,7 @@ The following need to be installed.
 + rbenv (ruby package manager)
 + ruby
 + geos (geospatial library that supports the rgeo gem)
-+ imagemagick
++ imagemagick (for manipulating image file uploads)
 
 Install all of your prequisites using [homebrew](http://brew.sh/)
 
