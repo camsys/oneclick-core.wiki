@@ -73,7 +73,15 @@ Optional: Add sample data to your development setup.
 rake db:sample:all
 ```
 
-## 6. Start Your Server
+## 6. Translations
+
+To build locales and load locale files, run:
+```
+rake simple_translation_engine:update
+```
+ 
+
+## 7. Start Your Server
 
 ```
 rails s
