@@ -81,9 +81,14 @@ To build locales and load locale files, run:
 ```
 rake simple_translation_engine:update
 ```
- 
 
-## 7. Start Your Server
+
+## 7. Setup local_env.yml file
+
+Locally, you can configure ENV variables using a local_env.yml file. Copy the example file (local_env.yml.example), rename to `local_env.yml`, and uncomment, modify, or add any ENV variables needed to configure your app properly.
+
+
+## 8. Start Your Server
 
 ```
 rails s
