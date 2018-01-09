@@ -175,7 +175,30 @@ Include a email field inside a user object. For example:
 If successful, a 200 response will be returned with a message confirming that a password reset email was sent.
 A 400 response and an error message will be returned if the email does not exist.
 
+## 4. Resend Email Confirmation
 
+### Description
+Resend the devise email confirmation, based on user email address. Sends the user an email with the confirmation link.
+
+### Url
+    
+ACTION api/v2/users/resend_email_confirmation
+
+### Request
+Include a email field inside a user object. For example:
+
+```
+{
+    "user": {
+        "email": "user@email.com"
+    }
+}
+```
+
+### Response
+
+If successful, a 200 response will be returned with a message confirming that a new email confirmation message has been sent.
+A 400 response and an error message will be returned if the email does not exist.
 
 # Agencies
 
