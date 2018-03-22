@@ -16,13 +16,21 @@ When creating a new service, a checklist of available eligibilities, accommodati
 
 For instance, if you click the Eligibilities link, you will be brought to a page that shows all the eligibilities currently supported by the system.  
 
-_Image 1_
+This list shows the _code_ which is an internal identifier for the eligibility, you will also see the English Name, Note, and Question for that eligibility.
 ![](https://github.com/camsys/oneclick-core/blob/master/Guide/Eligs.png)
+_All Eligibilities_
+
+If you click on one of the eligibilities, you will be taken to a page where you will be able to set all the Names, Notes, and Questions for all the supported languages, and you will be able to Delete the eligibility if it is no longer needed by ANY service.  Be sure to include Name, Note, and Question for all supported languages.  Depending on the context, the traveler may need to see each eligibility listed as a question, a sentence (note), or by name.
 
 ![](https://github.com/camsys/oneclick-core/blob/master/Guide/Eligs2.png)
+_Translations of the ADA Eligibility_
+
+If you want to create a new eligibility, enter a code for the new eligibility in the form below.  This will create a new, blank eligibility, and you will be able to provide all the descriptions.  Once this is done, any service will be able to require this new eligibility when being matched with travelers.
 
 ![](https://github.com/camsys/oneclick-core/blob/master/Guide/Eligs3.png)
+_Use this Form to Create a new Eligibility_
 
+Accommodations and purposes are managed in the exact same way as eligibilities.
 
 
 
