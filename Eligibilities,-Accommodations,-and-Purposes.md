@@ -16,7 +16,8 @@ When creating a new service, a checklist of available eligibilities, accommodati
 
 For instance, if you click the Eligibilities link, you will be brought to a page that shows all the eligibilities currently supported by the system.  
 
-![List of all Eligibilities](https://github.com/camsys/oneclick-core/blob/master/Guide/Eligs.png)
+_Image 1_
+![](https://github.com/camsys/oneclick-core/blob/master/Guide/Eligs.png)
 
 ![](https://github.com/camsys/oneclick-core/blob/master/Guide/Eligs2.png)
 
