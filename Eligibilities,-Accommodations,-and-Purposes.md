@@ -11,6 +11,10 @@ Accommodations are the opposite of eligibilities.  Travelers require services to
 ## Purposes
 Some services only provide transportation for specific purposes. For instance, a particular service may provide transportation for medical appointments but will not provide transportation for shopping trips.
 
-# How are Eligibilities, Accommodations and Purposes defined?
-When creating a new service, a checklist of available eligibilities, accommodations, and purposes is displayed.  These lists are controlled through the admin interface.  On the admin page there are three
+# How do I create eligibilities, accommodations, and purposes?
+When creating a new service, a checklist of available eligibilities, accommodations, and purposes is displayed.  These lists are controlled through the admin interface.  On the admin page there are three links: Eligibilities, Accommodations, and Purposes. All three links provide 
+
+
+
+
 
