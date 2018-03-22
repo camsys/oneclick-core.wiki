@@ -1,6 +1,6 @@
 # What are Eligibilities, Accommodations, and Purposes?
 
-Eligibilities, accommodations, and purposes are used to determine whether a particular service is eligible to serve a given traveler and trip.
+Eligibilities, accommodations, and purposes are used to determine whether a particular service is eligible to provide transportation for a given traveler and trip.
 
 ## Eligibilities
 Services require travelers to have certain eligibilities in order to user their service. For instance, a service may only provide transportation for veterans, or for people over 65 years of age. 
