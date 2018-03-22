@@ -14,6 +14,8 @@ Some services only provide transportation for specific purposes. For instance, a
 # How do I create eligibilities, accommodations, and purposes?
 When creating a new service, a checklist of available eligibilities, accommodations, and purposes is displayed.  These lists are controlled through the admin interface.  On the admin page there are three links: Eligibilities, Accommodations, and Purposes. All three links provide 
 
+![](https://github.com/camsys/oneclick-core/blob/master/Guide/Eligs.png)
+
 
 
 
