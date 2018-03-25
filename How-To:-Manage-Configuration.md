@@ -18,4 +18,9 @@ Each day a task is automatically run that will do some basic maintenance and sen
 * **Get Ride Pilot Purposes** Select this if you use RidePilot for booking and want to sync 1-Click's trip purposes with RidePilot's purposes.
 * **Feedback Reminders** Select this if you want to send reminders to the Site Administrators for feedback that is overdue.
 
+# Miscellaneous
+
+* **Days before sending feedback reminders** How many days before feedback is listed as overdue.
+* **Traveler UI URL** What is the URL of the traveler interface? This is used when redirecting users who have confirmed new accounts.
+* **Require User Confirmation** Do we need to require users to confirm their emails before giving them full access to the site?
 
