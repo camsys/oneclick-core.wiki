@@ -17,7 +17,7 @@ For each taxi service, you will need to define a coverage area. The service will
 ![](https://github.com/camsys/oneclick-core/blob/master/Guide/SingleCoverage.png)
 
 ## Fares
-1-Click can display a fare estimate for trips on this service.  There are 6 types of fares that 1-Click Supports.
+1-Click can display a fare estimate for trips on this service.  There are 6 types of fares that 1-Click Supports. Select the one that best fits your service.
 ### Flat
 Every trip made on the service has the same fare.  To use this type of service, simply enter the flat fare. 
 ![](https://github.com/camsys/oneclick-core/blob/master/Guide/FareFlat.png)
@@ -37,3 +37,5 @@ If you select Empty, no fare will be shown for the service.
 If you select URL, then instead of estimating the fare, a URL will be displayed to the user. The user can click the URL and be taken to a page with full fare information.
 ![](https://github.com/camsys/oneclick-core/blob/master/Guide/FareURL.png)
 
+## Publish the Service
+The final step is to publish the service.  The service will not appear in any results, until it is published.
