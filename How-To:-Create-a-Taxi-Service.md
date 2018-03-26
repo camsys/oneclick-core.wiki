@@ -10,9 +10,8 @@ Whenever this service appears in a results for a trip plan, a description for th
 
 ## Accommodations
 Select the accommodations that this service provides.  For instance, if this service does not have wheelchair accessible vehicles, be sure that the wheelchair checkboxes are left empty.  Doing this will prevent the taxi service from appearing in a search for someone who asks for wheelchair access.
-
-<IMAGE>
+![](https://github.com/camsys/oneclick-core/blob/master/Guide/Accommodation.png)
 
 ## Service Area
-For each taxi service, you will need to define a coverage area. The service will only appear in trip planning results if the trip falls within the Taxi company's coverage area.  You can add coverage area by simply typing the name of the cities, counties, or zipcodes that your service covers. The full list of cities, counties, and zipcodes is controlled in the [Geography](https://github.com/camsys/oneclick-core/wiki/How-To:--Manage-Geographies) screen.
-<Image>
+For each taxi service, you will need to define a coverage area. The service will only appear in trip planning results if the trip falls within the Taxi company's coverage area.  You can add coverage area by simply typing the name of the cities, counties, or zipcodes that your service covers. The full list of cities, counties, and zipcodes is controlled in the [Geography](https://github.com/camsys/oneclick-core/wiki/How-To:--Manage-Geographies) screen. After you have entered names of your coverage areas, click submit and your coverage area will be built.
+![](https://github.com/camsys/oneclick-core/blob/master/Guide/SingleCoverage.png)
