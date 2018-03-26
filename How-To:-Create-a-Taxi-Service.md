@@ -15,3 +15,13 @@ Select the accommodations that this service provides.  For instance, if this ser
 ## Service Area
 For each taxi service, you will need to define a coverage area. The service will only appear in trip planning results if the trip falls within the Taxi company's coverage area.  You can add coverage area by simply typing the name of the cities, counties, or zipcodes that your service covers. The full list of cities, counties, and zipcodes is controlled in the [Geography](https://github.com/camsys/oneclick-core/wiki/How-To:--Manage-Geographies) screen. After you have entered names of your coverage areas, click submit and your coverage area will be built.
 ![](https://github.com/camsys/oneclick-core/blob/master/Guide/SingleCoverage.png)
+
+## Fares
+1-Click can display a fare estimate for trips on this service.  There are 6 types of fares that 1-Click Supports.
+### Flat
+Every trip made on the service has the same fare.  To use this type of service, simply enter the flat fare. 
+### Mileage
+Each trip has a flat initial charge and then an additional charge for each mile. TO use this type of fare structure, enter the base fare and the mileage rate.
+### Zone Fares
+Zone fares are fares where the specific locations that you travel determine the fare.  To use zone-based fares, create all the zones in the same way that you created coverage areas and then define the fares to travel between the zones.
+In the example below, two zones are created. Zone A is Suffolk County, and Zone B is Norfolk County.  The cost to travel within Suffolk County is $5.  The cost to travel within Norfolk County is $7.  The cost to travel between the counties is $10.
