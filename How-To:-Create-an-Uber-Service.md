@@ -3,13 +3,13 @@ To create a new Uber service, click on Services and scroll to the bottom of the 
 Ubers have 4 types of information that need to be entered, General Information, Comments, Accommodations, and Service Area.
 
 ## General Info
-General Info is where basic contact information and logos are loaded.  If the Service is managed by a specific agency, you can optionally assign your new taxi service to that Agency.
+General Info is where basic contact information and logos are loaded.  If the Service is managed by a specific agency, you can optionally assign your new Uber service to that Agency.
 
 ## Comments
-Whenever this service appears in a results for a trip plan, a description for the taxi service will be displayed.  Be sure to enter descriptions for all the languages supported by 1-Click.
+Whenever this service appears in a results for a trip plan, a description for the Uber service will be displayed.  Be sure to enter descriptions for all the languages supported by 1-Click.
 
 ## Accommodations
-Select the accommodations that this service provides.  For instance, if this service does not have wheelchair accessible vehicles, be sure that the wheelchair checkboxes are left empty.  Doing this will prevent the taxi service from appearing in a search for someone who asks for wheelchair access.
+Select the accommodations that this service provides.  For instance, if this service does not have wheelchair accessible vehicles, be sure that the wheelchair checkboxes are left empty.  Doing this will prevent the Uber service from appearing in a search for someone who asks for wheelchair access.
 ![](https://github.com/camsys/oneclick-core/blob/master/Guide/Accommodation.png)
 
 ## Service Area
