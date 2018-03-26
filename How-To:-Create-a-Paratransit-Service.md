@@ -19,6 +19,11 @@ There are two types of coverage areas for Paratransit Services. For the areas li
 
 ![](https://github.com/camsys/oneclick-core/blob/master/Guide/DoubleCoverage.png)
 
+## Schedules
+You need to define a schedule for the paratransit services.  Results will not be shown for trips that occur outside the hours defined for the service.
+
+![](https://github.com/camsys/oneclick-core/blob/master/Guide/Schedule.png)
+
 ## Fares
 1-Click can display a fare estimate for trips on this service.  There are 6 types of fares that 1-Click Supports. Select the one that best fits your service.
 ### Flat
@@ -39,6 +44,9 @@ If you select Empty, no fare will be shown for the service.
 ### URL
 If you select URL, then instead of estimating the fare, a URL will be displayed to the user. The user can click the URL and be taken to a page with full fare information.
 ![](https://github.com/camsys/oneclick-core/blob/master/Guide/FareURL.png)
+
+## Booking
+If this service is setup to book with RidePilot or Trapeze, enter the service ID for that service as it is listed in the booking agency's database.
 
 ## Publish the Service
 The final step is to publish the service.  The service will not appear in any results, until it is published.
