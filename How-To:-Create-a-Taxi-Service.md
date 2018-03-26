@@ -25,3 +25,10 @@ Each trip has a flat initial charge and then an additional charge for each mile.
 ### Zone Fares
 Zone fares are fares where the specific locations that you travel determine the fare.  To use zone-based fares, create all the zones in the same way that you created coverage areas and then define the fares to travel between the zones.
 In the example below, two zones are created. Zone A is Suffolk County, and Zone B is Norfolk County.  The cost to travel within Suffolk County is $5.  The cost to travel within Norfolk County is $7.  The cost to travel between the counties is $10.
+### Taxi Fare Finder
+[Taxi Fare Finder](https://www.taxifarefinder.com) is a service that provides taxi fare estimates using the Taxi Fare rules specific to individual cities. To use this type of fare, enter the city name supported by Taxi Fare Finder.  
+### Empty
+If you select Empty, no fare will be shown for the service.
+### URL
+If you select URL, then instead of estimating the fare, a URL will be displayed to the user. The user can click the URL and be taken to a page with full fare information.
+
