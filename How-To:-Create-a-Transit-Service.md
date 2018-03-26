@@ -1,12 +1,12 @@
 It is not required to you manually enter fixed-route transit services into 1-Click.  OpenTripPlanner provides all the fixed route schedules.  However, if you want to show a logo or provide additional fare info for the service when it is displayed in 1-Click, you can link the 1-Click transit service to the transit service coming from OpenTripPlanner.  The
 
-Taxi's have 4 types of information that need to be entered, General Information, Comments, Transit Details, and Fare.
+Transit services have 4 types of information that need to be entered, General Information, Comments, Transit Details, and Fare.
 
 ## General Info
-General Info is where basic contact information and logos are loaded.  If the Service is managed by a specific agency, you can optionally assign your new taxi service to that Agency.
+General Info is where basic contact information and logos are loaded.  If the Service is managed by a specific agency, you can optionally assign your new transit service to that Agency.
 
 ## Comments
-Whenever this service appears in a results for a trip plan, a description for the taxi service will be displayed.  Be sure to enter descriptions for all the languages supported by 1-Click.
+Whenever this service appears in a results for a trip plan, a description for the transit service will be displayed.  Be sure to enter descriptions for all the languages supported by 1-Click.
 
 ## Transit Details
 The only piece of information needed here is the GTFS ID.  When OpenTripPlanner returns a transit trip, 1-Click will match the GTFS for that trip what is listed here and then include Logos and additional Fare information if it is listed.
