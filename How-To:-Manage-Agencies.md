@@ -8,3 +8,13 @@ Two types of agencies are currently supported in 1-Click: *partner agencies* and
 
 ***
 
+To create an agency, click on the **Agencies** page. 
+
+Here you will see a full list of the agencies in the system.  To add a new agency, give the agency a name in the form at the bottom of the page and decide whether you want to create a **Transportation Agency** or a **Partner Agency** as defined 
+above.
+
+![](https://github.com/camsys/oneclick-core/blob/master/Guide/Agency1.png)
+
+After creating your blank agency, you will need to complete the basic info for that agency. This is includes contact info, website, logo, and a description of the agency for each language supported by 1-Click. 
+
+https://github.com/camsys/oneclick-core/blob/master/Guide/Agency1.png![](https://github.com/camsys/oneclick-core/blob/master/Guide/Agency2.png)
