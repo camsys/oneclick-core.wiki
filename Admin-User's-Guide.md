@@ -33,5 +33,5 @@ The Service page is the most important page in the application. This is where al
 TODO
 
 ## Translations
-TODO 
+The [Translations](https://github.com/camsys/oneclick-core/wiki/How-To:-Manage-Translations) page is where all the translations and text shown on the Traveler UI are controlled.
 
