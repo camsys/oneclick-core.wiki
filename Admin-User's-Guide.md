@@ -27,7 +27,7 @@ The [Landmarks](https://github.com/camsys/oneclick-core/wiki/How-To:-Manage-Land
 TODO
 
 ### Services
-The Service page is the most important page in the application. This is where all the service ([paratransit](https://github.com/camsys/oneclick-core/wiki/How-To:-Create-a-Paratransit-Service), [Uber](https://github.com/camsys/oneclick-core/wiki/How-To:-Create-an-Uber-Service), [taxi](https://github.com/camsys/oneclick-core/wiki/How-To:-Create-a-Taxi-Service), and [transit](https://github.com/camsys/oneclick-core/wiki/How-To:-Create-a-Transit-Service) are configured.)
+The Service page is the most important page in the application. This is where all the individual services are created and managed.  This includes [paratransit](https://github.com/camsys/oneclick-core/wiki/How-To:-Create-a-Paratransit-Service), [Uber](https://github.com/camsys/oneclick-core/wiki/How-To:-Create-an-Uber-Service), [taxi](https://github.com/camsys/oneclick-core/wiki/How-To:-Create-a-Taxi-Service), and [transit](https://github.com/camsys/oneclick-core/wiki/How-To:-Create-a-Transit-Service) services.
 
 ### Translations
 ### Staff and Travelers
