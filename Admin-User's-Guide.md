@@ -1,8 +1,6 @@
-# OneClickCore Admin User's Guide
+# Admin User's Guide
 
-
-
-## Pages
+## Administrative Pages
 
 ### Accommodations, Eligibilities, and Purposes
 [Accommodations, Eligibilities, and Purposes](https://github.com/camsys/oneclick-core/wiki/How-To:-Manage-Eligibilities,-Accommodations,-and-Purposes) are the shared database of accommodations that services can provide (e.g., wheelchair accessibility), eligibilities that services can require (e.g., minimum age), and trip purposes that services support (e.g., medical trips, grocery trips, etc.)
