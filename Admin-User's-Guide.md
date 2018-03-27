@@ -24,7 +24,7 @@ The [Geography](https://github.com/camsys/oneclick-core/wiki/How-To:--Manage-Geo
 The [Landmarks](https://github.com/camsys/oneclick-core/wiki/How-To:-Manage-Landmarks) page is where custom geocoded locations are stored. 
 
 ## Reports
-TODO
+Admins and Partners have access to [Reports](https://github.com/camsys/oneclick-core/wiki/How-To:-View-Reports) that will display important system information in a graphical format as well as permit staff to download system data for offline reporting.
 
 ## Services
 The Service page is the most important page in the application. This is where all the individual services are created and managed.  This includes [paratransit](https://github.com/camsys/oneclick-core/wiki/How-To:-Create-a-Paratransit-Service), [Uber](https://github.com/camsys/oneclick-core/wiki/How-To:-Create-an-Uber-Service), [taxi](https://github.com/camsys/oneclick-core/wiki/How-To:-Create-a-Taxi-Service), and [transit](https://github.com/camsys/oneclick-core/wiki/How-To:-Create-a-Transit-Service) services.
