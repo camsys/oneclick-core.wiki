@@ -1,4 +1,5 @@
 # Admin User's Guide
+This is the admin user's guide for 1-Click.  This guide will walk you through all the configuration required to launch and manage 1-Click.  This guide covers every single option on the Admin console including how to setup services, agencies, staff, and all the options available for each of those items.
 
 ## Accommodations, Eligibilities, and Purposes
 [Accommodations, Eligibilities, and Purposes](https://github.com/camsys/oneclick-core/wiki/How-To:-Manage-Eligibilities,-Accommodations,-and-Purposes) are the shared database of accommodations that services can provide (e.g., wheelchair accessibility), eligibilities that services can require (e.g., minimum age), and trip purposes that services support (e.g., medical trips, grocery trips, etc.)
