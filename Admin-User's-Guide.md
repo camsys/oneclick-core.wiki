@@ -5,16 +5,30 @@
 ## Pages
 
 ### Accommodations, Eligibilities, and Purposes
-[Accommodations, eligibilities, and purposes](https://github.com/camsys/oneclick-core/wiki/How-To:-Manage-Eligibilities,-Accommodations,-and-Purposes) are the shared database of accommodations that services can provide (e.g., wheelchair accessibility), eligibilities that services can require (e.g., minimum age), and trip purposes that services support (e.g., medical trips, grocery trips, etc.)
+[Accommodations, Eligibilities, and Purposes](https://github.com/camsys/oneclick-core/wiki/How-To:-Manage-Eligibilities,-Accommodations,-and-Purposes) are the shared database of accommodations that services can provide (e.g., wheelchair accessibility), eligibilities that services can require (e.g., minimum age), and trip purposes that services support (e.g., medical trips, grocery trips, etc.)
 ### Agencies
+
 ### Alerts
+TODO
+
 ### Configuration
+The [Configuration](https://github.com/camsys/oneclick-core/wiki/How-To:-Manage-Configuration) page is where basic settings are controlled.  These should rarely be adjusted. 
+
 ### Feedback
+The [Feedback](https://github.com/camsys/oneclick-core/wiki/How-To:-Manage-Feedback) page is where customer feedback is received and replied to.
+
 ### Geography 
-Geography[Geography](https://github.com/camsys/oneclick-core/wiki/How-To:--Manage-Geographies)
+The [Geography](https://github.com/camsys/oneclick-core/wiki/How-To:--Manage-Geographies) page is where shape files are uploaded for counties, cities, zips, and custom zones.
+
 ### Landmarks
+The [Landmarks](https://github.com/camsys/oneclick-core/wiki/How-To:-Manage-Landmarks) page is where custom geocoded locations are stored. 
+
 ### Reports
+TODO
+
 ### Services
+The Service page is the most important page in the application. This is where all the service ([paratransit](https://github.com/camsys/oneclick-core/wiki/How-To:-Create-a-Paratransit-Service), [Uber](https://github.com/camsys/oneclick-core/wiki/How-To:-Create-an-Uber-Service), [taxi](https://github.com/camsys/oneclick-core/wiki/How-To:-Create-a-Taxi-Service), and [transit](https://github.com/camsys/oneclick-core/wiki/How-To:-Create-a-Transit-Service) are configured.)
+
 ### Translations
 ### Staff and Travelers
 
