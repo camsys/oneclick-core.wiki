@@ -17,4 +17,4 @@ above.
 
 After creating your blank agency, you will need to complete the basic info for that agency. This is includes contact info, website, logo, and a description of the agency for each language supported by 1-Click. 
 
-https://github.com/camsys/oneclick-core/blob/master/Guide/Agency1.png![](https://github.com/camsys/oneclick-core/blob/master/Guide/Agency2.png)
+![](https://github.com/camsys/oneclick-core/blob/master/Guide/Agency2.png)
