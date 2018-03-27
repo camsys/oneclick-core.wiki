@@ -16,6 +16,6 @@ _Admins_ will have full access to 1-Click, this includes editing configurations,
 
 Members of an agency will only have access to the rights of their agency.  For instance, if the person is a member of a _Transportation Agency_, he or she will be able to manage transportation services listed under that agency. If the person is a member of a _Partner Agency_, he or she will be able to manage transportation services listed under that agency, and he or she will be able to view all the reports in the system.
 
-![](https://github.com/camsys/oneclick-core/blob/master/Guide/Staff1.png)
+![](https://github.com/camsys/oneclick-core/blob/master/Guide/Staff2.png)
 
 Removing Admin and Agency access from a Staff person will automatically demote that Staff person to the role of Traveler. Similarly, adding these roles to a Traveler will promote that user to Staff member.
