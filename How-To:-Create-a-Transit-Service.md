@@ -1,3 +1,9 @@
+A *service* in 1-Click is a specific provider of transportation services that a traveler might use to get to their destination. Types of services include fixed-route *transit*, demand-response *paratransit*, *taxi*, and *uber*. Services can be configured with information about them to display to users, as well as with availability rules determining which trip requests they show up in. Examples include schedules, service areas, accommodations, etc. Services can also be configured to book trips through 3rd-party booking software, such as RidePilot.
+
+A service may belong to an umbrella agency, which determines which staff users have permissions to edit it.
+
+***
+
 It is not required to you manually enter fixed-route transit services into 1-Click.  OpenTripPlanner provides all the fixed route schedules.  However, if you want to show a logo or provide additional fare info for the service when it is displayed in 1-Click, you can link the 1-Click transit service to the transit service coming from OpenTripPlanner.  The
 
 Transit services have 4 types of information that need to be entered, General Information, Comments, Transit Details, and Fare.
