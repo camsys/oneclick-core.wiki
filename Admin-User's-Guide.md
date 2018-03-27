@@ -9,7 +9,7 @@ This page is the top-level of the admin guide. Clicking on any of the links abov
 [Agencies](https://github.com/camsys/oneclick-core/wiki/How-To:-Manage-Agencies) are placeholders for an organization. Agencies are useful for delegating the task of managing transportation service data.  Since agencies can create and edit their own transportation services, admins can be relieved of managing all the transportation data by allowing agencies to manage their own data.
 
 ## Alerts
-TODO
+1-Click can generate [Alerts](https://github.com/camsys/oneclick-core/wiki/How-To:-Manage-Alerts) for system-wide announcements or targeted alerts for individual users.
 
 ## Configuration
 The [Configuration](https://github.com/camsys/oneclick-core/wiki/How-To:-Manage-Configuration) page is where basic settings are controlled.  These should rarely be adjusted. 
