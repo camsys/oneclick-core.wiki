@@ -12,7 +12,7 @@ This page is the top-level of the admin guide. Clicking on any of the links abov
 1-Click can generate [Alerts](https://github.com/camsys/oneclick-core/wiki/How-To:-Manage-Alerts) for system-wide announcements or targeted alerts for individual users.
 
 ## Configuration
-The [Configuration](https://github.com/camsys/oneclick-core/wiki/How-To:-Manage-Configuration) page is where basic settings are controlled.  These should rarely be adjusted. 
+The [Configuration](https://github.com/camsys/oneclick-core/wiki/How-To:-Manage-Configuration) page is where basic settings are controlled.  These should rarely be adjusted. This settings include location of the OpenTripPlanner server, API keys, etc.
 
 ## Feedback
 The [Feedback](https://github.com/camsys/oneclick-core/wiki/How-To:-Manage-Feedback) page is where customer feedback is received and replied to.
