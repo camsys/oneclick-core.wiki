@@ -30,7 +30,7 @@ TODO
 The Service page is the most important page in the application. This is where all the individual services are created and managed.  This includes [paratransit](https://github.com/camsys/oneclick-core/wiki/How-To:-Create-a-Paratransit-Service), [Uber](https://github.com/camsys/oneclick-core/wiki/How-To:-Create-an-Uber-Service), [taxi](https://github.com/camsys/oneclick-core/wiki/How-To:-Create-a-Taxi-Service), and [transit](https://github.com/camsys/oneclick-core/wiki/How-To:-Create-a-Transit-Service) services.
 
 ## Staff and Travelers
-TODO
+The [Staff and Travelers](https://github.com/camsys/oneclick-core/wiki/How-To:-Manage-Staff-and-Travelers) pages are were all system users are managed.  This includes adding/removing roles, editing basic info, and setting passwords.
 
 ## Translations
 The [Translations](https://github.com/camsys/oneclick-core/wiki/How-To:-Manage-Translations) page is where all the translations and text shown on the Traveler UI are controlled.
