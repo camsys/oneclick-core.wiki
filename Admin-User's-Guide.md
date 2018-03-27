@@ -6,7 +6,7 @@ This page is the top-level of the admin guide. Clicking on any of the links abov
 [Accommodations, Eligibilities, and Purposes](https://github.com/camsys/oneclick-core/wiki/How-To:-Manage-Eligibilities,-Accommodations,-and-Purposes) are the shared database of accommodations that services can provide (e.g., wheelchair accessibility), eligibilities that services can require (e.g., minimum age), and trip purposes that services support (e.g., medical trips, grocery trips, etc.)
 
 ### Agencies
-[https://github.com/camsys/oneclick-core/wiki/How-To:-Manage-Agencies](https://github.com/camsys/oneclick-core/wiki/How-To:-Manage-Agencies) are placeholders for an organization. Agencies are useful for delegating the task of managing transportation service data.  Since agencies can create and edit their own transportation services, admins can be relieved of managing all the transportation data by allowing agencies to manage their own data.
+[Agencies](https://github.com/camsys/oneclick-core/wiki/How-To:-Manage-Agencies) are placeholders for an organization. Agencies are useful for delegating the task of managing transportation service data.  Since agencies can create and edit their own transportation services, admins can be relieved of managing all the transportation data by allowing agencies to manage their own data.
 
 ## Alerts
 TODO
