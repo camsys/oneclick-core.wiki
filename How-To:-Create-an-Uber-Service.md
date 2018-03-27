@@ -1,3 +1,9 @@
+A *service* in 1-Click is a specific provider of transportation services that a traveler might use to get to their destination. Types of services include fixed-route *transit*, demand-response *paratransit*, *taxi*, and *uber*. Services can be configured with information about them to display to users, as well as with availability rules determining which trip requests they show up in. Examples include schedules, service areas, accommodations, etc. Services can also be configured to book trips through 3rd-party booking software, such as RidePilot.
+
+A service may belong to an umbrella agency, which determines which staff users have permissions to edit it.
+
+***
+
 To create a new Uber service, click on Services and scroll to the bottom of the page. Enter the name of the Uber service in the box (UberX is probably a good suggestion) and select Uber as the type of your service.
 
 Ubers have 4 types of information that need to be entered, General Information, Comments, Accommodations, and Service Area.
