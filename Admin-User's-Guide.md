@@ -1,4 +1,3 @@
-# Admin User's Guide
 This is the admin user's guide for 1-Click.  This guide will walk you through all the configuration required to launch and manage 1-Click.  This guide covers every single option on the Admin console including how to setup services, agencies, staff, and all the options available for each of those items.
 
 This page is the top-level of the admin guide. Clicking on any of the links above will provide more in-depth detail about each topic.
