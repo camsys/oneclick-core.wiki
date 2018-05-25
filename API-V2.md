@@ -855,6 +855,7 @@ Successful response will receive a 200 code and a user profile object that conta
 
 * first_name _str_
 * last_name _str_
+* age _integer_
 * email _str_
 * accommodations _array_ Array of required accommodations.  Each element in the array will contain the name, note, question, and code for the accommodation.
 * eligibilities _array_ Array of answered eligibility questions.  Each element in the array will contain the name, note, question, code and answer to the eligibility question.
@@ -870,6 +871,7 @@ Example Response:
             "first_name": "George",
             "last_name": "Burdell",
             "email": "GPBurdell@oneclick.com",
+            "age": 22,
             "eligibilities": [
               {
                 "name": "Disabled",
@@ -940,6 +942,7 @@ Example Request:
     "email": "gpburdell@gmail.com", 
     "first_name": "George", 
     "last_name": "Burdell",
+    "age", 22,
     "preferred_locale": "es",
     "password": "welcome1",
     "password_confirmation": "welcome1"
