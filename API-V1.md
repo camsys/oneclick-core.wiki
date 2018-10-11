@@ -157,6 +157,13 @@ Plan a trip, receiving back an array of possible itineraries and other associate
 * departure_type _string_ [OPTIONAL] (valid values are ‘arrive’, ‘depart’)
 * mode _array_ [OPTIONAL] an array of strings, defaults to all modes. Accepts "paratransit", "transit", "taxi", "uber", "walk", "bicycle", "car".
 
+In addition, options may be passed outside of the trip object:
+
+* user_profile _hash_ Updates the traveler's profile before planning the trip. Will accept the following options:
+
+User Profile Hash:
+* attributes _hash_ updates any of the passed attributes by key with the passed value. E.g. ({"first_name": "Madonna"}) The age integer attribute passes the user's age. If the age is blank, the user assumed to be eligible for age-dependent services
+
 #### Results
 
 A successful plan response will return the following attributes:
