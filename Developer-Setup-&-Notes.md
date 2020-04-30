@@ -39,6 +39,12 @@ Setup rbenv to default to ruby 2.4.0
 cd oneclick-core
 rbenv local 2.4.0
 ``` 
+Ruby <2.4 is incompatible with OpenSSL 1.1 so you may have to install OpenSSL 1.0 and then link it. For example:
+```
+brew install rbenv/tap/openssl@1.0
+rvm install 2.1.2 -C --with-openssl-dir=`brew --prefix openssl@1.0`
+```
+
 ## 4. Install Bundler and Gems
 Install bundler and install gems.
 ``` 
@@ -98,7 +104,7 @@ Open a browser and go to `localhost:3000`.
 
 Login with
 ```
-email: admin@oneclick.com
+email: 1-click@camsys.com
 pword: welcome1
 ```
 
