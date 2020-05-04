@@ -10,7 +10,7 @@ After clicking on the Staff link, you will be brought to a screen with all the S
 
 ![](https://github.com/camsys/oneclick-core/blob/master/Guide/Staff1.png)
 
-To add a new Staff Person, enter his or her name, email, and an initial password in the form at the bottom of the page. From this form you will also be able denote this user as an Admin or a member of an Agency.
+To add a new Staff Person, enter his or her name, email, and an initial password in the form at the bottom of the page. The password needs to have at least one letter and numeral, and is allowed the symbols _ * # $ % for use. From this form you will also be able denote this user as an Admin or a member of an Agency.
 
 _Admins_ will have full access to 1-Click, this includes editing configurations, creating and destroying services, viewing reports, etc.
 
