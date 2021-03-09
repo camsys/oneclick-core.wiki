@@ -15,7 +15,7 @@ General Info is where basic contact information and logos are loaded.  If the Se
 Whenever this service appears in a results for a trip plan, a description for the transit service will be displayed.  Be sure to enter descriptions for all the languages supported by 1-Click.
 
 ## Transit Details
-The only piece of information needed here is the GTFS ID.  When OpenTripPlanner returns a transit trip, 1-Click will match the GTFS for that trip what is listed here and then include Logos and additional Fare information if it is listed.
+The only piece of information needed here is the GTFS ID.  When OpenTripPlanner returns a transit trip, 1-Click will match the GTFS for that trip what is listed here, match it to a Transit Service, and then include Logos and additional Fare information if it is listed.
 
 ## Fares
 1-Click can display a fare estimate for trips on this service.  There are 6 types of fares that 1-Click Supports. Select the one that best fits your service.
