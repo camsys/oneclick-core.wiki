@@ -81,6 +81,8 @@ Optional: Add sample data to your development setup.
 rake db:sample:all
 ```
 
+Note: If you're using the Ecolane test user, One Click Core automatically inserts that user into the database when you try logging in with it. This user is built using Ecolane's booking API.
+
 ## 6. Translations
 
 To build locales and load locale files, run:
