@@ -111,6 +111,14 @@ pword: welcome1
 ```
 
 # Developer Notes
+## OCC Configuration
+Once you have your app set up and you can successfully navigate to the Admin Console, you will need to do some configuration. Check out the Wiki page on [Configuration](https://github.com/camsys/oneclick-core/wiki/How-To:-Manage-Configuration) for more information. At minimum you'll need to set at minimum the URL of the Open Trip Planner Server.
+
+From there you can set up external booking APIs as needed depending on the particular One Click project you're working on.
+
+In addition you'll need to set up [Geographies](https://github.com/camsys/oneclick-core/wiki/How-To:--Manage-Geographies), and a Transportation [Service](https://github.com/camsys/oneclick-core/wiki/How-To:-Create-a-Paratransit-Service). 
+
+If you need help with configuration options, check or ask for the QA instance of One Click that you are working on. There you can grab whatever config options you need and plug them into your local instance.
 
 ## PostGIS database reset issue
 
