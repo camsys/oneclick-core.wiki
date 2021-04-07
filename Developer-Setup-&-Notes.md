@@ -120,6 +120,8 @@ In addition you'll need to set up [Geographies](https://github.com/camsys/onecli
 
 If you need help with configuration options, check or ask for the QA instance of One Click that you are working on. There you can grab whatever config options you need and plug them into your local instance.
 
+See also the [OCC New Server Setup](https://github.com/camsys/oneclick-core/wiki/OCC-New-Server-Setup) Wiki page.
+
 ## PostGIS database reset issue
 
 You may run into the following error when running migrations, especially during ```rake db:reset```:
