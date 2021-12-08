@@ -39,10 +39,17 @@ Setup rbenv to default to ruby 2.4.0
 cd oneclick-core
 rbenv local 2.4.0
 ``` 
-Ruby <2.4 is incompatible with OpenSSL 1.1 so you may have to install OpenSSL 1.0 and then link it. For example:
+Ruby <=2.4 is incompatible with OpenSSL 1.1, and it causes the ffi gem to fail to install. You may have to install OpenSSL 1.0 and then link it.For example:
 ```
 brew install rbenv/tap/openssl@1.0
 rvm install 2.1.2 -C --with-openssl-dir=`brew --prefix openssl@1.0`
+```
+
+If the above doesn't work then try the below:
+```
+sudo chown -R $(whoami) /Users/<YOUR USER NAME HERE>/.rbenv/versions/2.4.0/lib/ruby/gems/*
+gem install ffi -v '1.9.23' -- --with-cflags="-Wno-error=implicit-function-declaration"
+bundle install
 ```
 
 ## 4. Install Bundler and Gems
