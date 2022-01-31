@@ -24,5 +24,5 @@ bundle exec rspec spec/controllers/admin --only-failures
 ```
 
 # Running Tests With RubyMine
-RubyMine makes it very convenient to run any part of the test suite. Simply go into the project tab in Ruby Mine's side bar, navigate down to the spec directory and right click whichever test, or subdirectory you want to run those respective tests, and then click either debug or run specs.
+RubyMine makes it very convenient to run any part of the test suite. Simply go into the project tab in Ruby Mine's side bar, navigate down to the spec directory and right click whichever test, or subdirectory you want to run those respective tests, and then click either debug or run specs. It lets you run everything in the **Running Tests With The Terminal** section only through a GUI instead of the terminal.
 
