@@ -169,7 +169,7 @@ Heroku:
 ### Oneclick IEUW(211 Ride) ReferNET Setup
 Locally:
 1. follow steps 1 and 2 of the ReferNET local setup above
-2. run `bundle exec ventura:load_database`
+2. run `bundle exec rake ventura:load_database`
 
 
 ### [[SIMPLE TRANSLATION ENGINE | https://github.com/camsys/simple_translation_engine/wiki]]
