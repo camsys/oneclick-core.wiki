@@ -5,7 +5,7 @@ The following need to be installed.
 + git
 + postgres
 + postgis
-+ rbenv (ruby package manager)
++ rbenv (ruby package manager) or asdf (multi-language version manager)
 + ruby
 + geos (geospatial library that supports the rgeo gem)
 + imagemagick (for manipulating image file uploads)
@@ -16,7 +16,7 @@ Install all of your prequisites using [homebrew](http://brew.sh/)
 brew install git postgres postgis rbenv ruby-build geos imagemagick
 ```
 
-Add rbenv to bash so that it loads every time you open a terminal
+Add rbenv/asdf to bash so that it loads every time you open a terminal
 ```
 echo 'if which rbenv > /dev/null; then eval "$(rbenv init -)"; fi' >> ~/.bash_profile
 source ~/.bash_profile
@@ -24,7 +24,7 @@ source ~/.bash_profile
 
 Install Ruby
 ```
-rbenv install 2.4.0
+rbenv install 2.6.9
 ruby -v
 
 ```
@@ -34,12 +34,12 @@ git clone https://github.com/camsys/oneclick-core.git
 ```
 
 ## 3. Setup rbenv
-Setup rbenv to default to ruby 2.4.0
+Setup rbenv to default to ruby 2.6.9
 ```
 cd oneclick-core
-rbenv local 2.4.0
+rbenv local 2.6.9
 ``` 
-Ruby <=2.4 is incompatible with OpenSSL 1.1, and it causes the ffi gem to fail to install. You may have to install OpenSSL 1.0 and then link it.For example:
+Ruby <=2.4 is incompatible with OpenSSL 1.1, and it causes the ffi gem to fail to install. If you're not using ruby version 2.6.9, you may have to install OpenSSL 1.0 and then link it. For example:
 ```
 brew install rbenv/tap/openssl@1.0
 rvm install 2.1.2 -C --with-openssl-dir=`brew --prefix openssl@1.0`
@@ -65,6 +65,12 @@ Gem::Ext::BuildError: ERROR: Failed to build gem native extension.
 ```
 Install the gem manually in this manner: `sudo gem install pg -v '0.21.0'`
 _Do not_ run the command `sudo bundle install` as it will cause unforeseen errors. If you run that command, you can undo it with `sudo bundle install --system`
+
+If you have problems installing nokogiri, try the following 
+```
+bundle config build.nokogiri --use-system-libraries
+bundle install
+```
 
 ## 5. Create Your Database
 
