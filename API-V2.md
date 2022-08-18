@@ -5,6 +5,7 @@
 1. [[Feedback|API-V2#feedback]]
 1. [[Places|API-v2#places]]
 1. [[Stomping Grounds|API-V2#stomping-grounds]]
+1. [[Travel Patterns|API-V2#travel-patterns]]
 1. [[Trips|API-V2#trips]]
 1. [[Users|API-V2#users]]
 1. [[Alerts|API-V2#alerts]]
@@ -718,6 +719,43 @@ Example request params for creating a new stomping ground:
 **404** Unable to find a stomping ground with that ID.
 
 
+
+# Travel Patterns
+
+## 1. Get Travel Patterns
+
+### Description
+
+Sends back a list of Travel Patterns 
+
+### Url
+    
+GET api/v2/travel_patterns
+
+### Request
+
+Send the params as part of the URL query string. All params are optional. 
+The API will only return Travel Patterns that:
+* Belong to the same Agency as the Traveler
+* Matches all of the provided params
+
+### EXAMPLE
+
+```
+{
+    "origin": {"lat": 42.0, "lon": 42.0},
+    "destination": {"lat": 42.0, "lon": 42.0},
+    "purpose": "Medical Emergency",
+    "date": "2022-08-25",
+    "start_time": 43200
+}
+```
+
+### Response
+
+**200** Includes JSON of matching travel patterns and aggregated service schedules
+
+**404** No Matching Travel Patterns Found
 
 # Trips
 
