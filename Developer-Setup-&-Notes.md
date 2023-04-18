@@ -24,7 +24,13 @@ source ~/.bash_profile
 
 Install Ruby
 ```
+# asdf
+asdf plugin add ruby
+asdf install ruby 2.6.9
+
+# rbenv
 rbenv install 2.6.9
+
 ruby -v
 
 ```
@@ -33,10 +39,15 @@ ruby -v
 git clone https://github.com/camsys/oneclick-core.git
 ```
 
-## 3. Setup rbenv
-Setup rbenv to default to ruby 2.6.9
+## 3. Setup Ruby Version
+Setup rbenv or asdf to use ruby 2.6.9
 ```
 cd oneclick-core
+
+# asdf
+asdf local ruby 2.6.9
+
+# rbenv
 rbenv local 2.6.9
 ``` 
 Ruby <=2.4 is incompatible with OpenSSL 1.1, and it causes the ffi gem to fail to install. If you're not using ruby version 2.6.9, you may have to install OpenSSL 1.0 and then link it. For example:
