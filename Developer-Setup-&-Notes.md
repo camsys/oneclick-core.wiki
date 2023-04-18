@@ -32,7 +32,6 @@ asdf install ruby 2.6.9
 rbenv install 2.6.9
 
 ruby -v
-
 ```
 ## 2. Clone the Project
 ```
